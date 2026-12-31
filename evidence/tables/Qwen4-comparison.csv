@@ -1,0 +1,55 @@
+variant,task,content_pass,strict_task_pass,seconds,main_request_input,processed_input_all_requests,generated_all_requests,session_compactions,tools,text_events,prompt_hash
+v6,Model response,True,True,4.38,1586,1586,24,0,,1,247212c0cc18bff27b796e0edcdccf3331f6001ca364ec8275854f6eab0d9a08
+v6,Data transformation,True,False,3.57,1669,599,169,0,,1,0aac795da2c8ba8eee677375c47c93efc1f1af04310eab3b8b52b182b4eddb1c
+v6,Missing information,True,False,4.62,1702,549,269,0,,1,51f83bec8a76aeac054ffe4e714497ad86237e816e4520c176a8794fbb6501c2
+v6,Failure detection,True,False,3.16,1621,789,118,0,read,1,bba1ae989bb1d31e55ed87568cfef2bf711d147af0812f7a3589d54164c8a3b2
+v6,Targeted code fix,True,True,2.98,1631,529,101,0,read edit,1,20125aeb484cb65cf0eca76680574bca28ed3091a71cf2cf8a0609f7faf19fd5
+v6,Cross-file edit,True,True,7.26,1647,749,444,0,read read edit read,1,40b8570c7be021f27eb8596a4fd39c21717c6db9e4fb5e1f8517c2863bdc129b
+v6,Python implementation,True,True,6.36,1662,817,359,0,read edit read,1,ead92e365d1268d261c6747aa03cab5463a798be74520ebf10833ed94fda7d38
+v6,Data transformation #2,False,False,3.41,1671,485,175,0,,1,0aac795da2c8ba8eee677375c47c93efc1f1af04310eab3b8b52b182b4eddb1c
+v6,Missing information #2,True,True,3.55,1704,518,183,0,,1,51f83bec8a76aeac054ffe4e714497ad86237e816e4520c176a8794fbb6501c2
+v6,Failure detection #2,True,True,2.16,1623,752,47,0,read,1,bba1ae989bb1d31e55ed87568cfef2bf711d147af0812f7a3589d54164c8a3b2
+v6,Targeted code fix #2,True,True,3.77,1633,566,181,0,read edit,1,20125aeb484cb65cf0eca76680574bca28ed3091a71cf2cf8a0609f7faf19fd5
+v6,Cross-file edit #2,True,True,5.52,1649,582,330,0,read read edit,1,40b8570c7be021f27eb8596a4fd39c21717c6db9e4fb5e1f8517c2863bdc129b
+v6,Python implementation #2,True,True,5.99,1664,599,364,0,read edit,1,ead92e365d1268d261c6747aa03cab5463a798be74520ebf10833ed94fda7d38
+v6,Data transformation #3,True,True,3.5,1671,483,189,0,,1,0aac795da2c8ba8eee677375c47c93efc1f1af04310eab3b8b52b182b4eddb1c
+v6,Missing information #3,True,False,2.38,1704,516,88,0,,1,51f83bec8a76aeac054ffe4e714497ad86237e816e4520c176a8794fbb6501c2
+v6,Failure detection #3,True,False,2.86,1623,790,107,0,read,1,bba1ae989bb1d31e55ed87568cfef2bf711d147af0812f7a3589d54164c8a3b2
+v6,Targeted code fix #3,True,True,2.95,1633,529,107,0,read edit,1,20125aeb484cb65cf0eca76680574bca28ed3091a71cf2cf8a0609f7faf19fd5
+v6,Cross-file edit #3,True,True,3.17,1649,582,125,0,read read write,1,40b8570c7be021f27eb8596a4fd39c21717c6db9e4fb5e1f8517c2863bdc129b
+v6,Python implementation #3,True,True,5.23,1664,599,302,0,read edit,1,ead92e365d1268d261c6747aa03cab5463a798be74520ebf10833ed94fda7d38
+v6,Read and weighted tie,True,True,3.51,1707,595,152,0,read,1,ec6a9492759708e70ecc9439543529a821031431d114b91750f85aacab8bfefd
+v6,Long context 1,True,True,4.67,11204,9271,5,0,,1,7bbe38f31167fb970e08364d853a01db385edea7b5d0aee445a34c6073c3fc77
+v6,Long context 2,True,True,4.68,20479,9271,5,0,,1,fcda1a1bc9cb9f8143cb2660887e77946502708915a5c0c1a5c1dca51d37bb12
+v6,Long context 3,True,True,4.8,29754,9271,5,0,,1,f4c213d445d29fff7f287de55911405e96c8ba417bcbd3ac9776906260d07c19
+v6,Long context 4,True,True,4.95,39028,9278,5,0,,1,b607dd94ea6230a54263d080850f997fa46fe1f09d883fbc9efd234ac069e4f7
+v6,Long context 5,True,True,8.74,48303,18553,5,0,,1,bab1ab847d4a62fbf82cd4eb8f91b10901309185d8e30bd3585fbd93249cb9f7
+v6,Long context 6,True,True,27.63,11736,34489,858,1,,1,3d75fb27fe00f95fcaa11115f08c5e181e255a378478ec3ae604db77204d5352
+v6,Exact recall,True,True,2.39,11806,59,115,1,,1,98a0f21f21e0d65434de813be481b45991b399d9b5721a7971468ab304b61a42
+stock,Model response,True,True,20.45,1582,1582,21,0,,1,247212c0cc18bff27b796e0edcdccf3331f6001ca364ec8275854f6eab0d9a08
+stock,Data transformation,True,True,8.11,1665,599,408,0,,1,0aac795da2c8ba8eee677375c47c93efc1f1af04310eab3b8b52b182b4eddb1c
+stock,Missing information,True,True,9.59,1698,549,558,0,,1,51f83bec8a76aeac054ffe4e714497ad86237e816e4520c176a8794fbb6501c2
+stock,Failure detection,True,True,3.83,1617,788,127,0,read,1,bba1ae989bb1d31e55ed87568cfef2bf711d147af0812f7a3589d54164c8a3b2
+stock,Targeted code fix,True,True,4.65,1627,529,164,0,read edit,1,20125aeb484cb65cf0eca76680574bca28ed3091a71cf2cf8a0609f7faf19fd5
+stock,Cross-file edit,True,True,9.16,1643,582,514,0,read read edit,1,40b8570c7be021f27eb8596a4fd39c21717c6db9e4fb5e1f8517c2863bdc129b
+stock,Python implementation,True,True,4.02,1658,562,174,0,read edit,1,ead92e365d1268d261c6747aa03cab5463a798be74520ebf10833ed94fda7d38
+stock,Data transformation #2,True,True,4.78,1667,485,280,0,,1,0aac795da2c8ba8eee677375c47c93efc1f1af04310eab3b8b52b182b4eddb1c
+stock,Missing information #2,True,True,2.95,1700,518,107,0,,1,51f83bec8a76aeac054ffe4e714497ad86237e816e4520c176a8794fbb6501c2
+stock,Failure detection #2,True,True,3.06,1619,752,79,0,read,1,bba1ae989bb1d31e55ed87568cfef2bf711d147af0812f7a3589d54164c8a3b2
+stock,Targeted code fix #2,True,True,6.39,1629,683,254,0,read edit read read,1,20125aeb484cb65cf0eca76680574bca28ed3091a71cf2cf8a0609f7faf19fd5
+stock,Cross-file edit #2,True,True,7.48,1645,654,402,0,read read write,1,40b8570c7be021f27eb8596a4fd39c21717c6db9e4fb5e1f8517c2863bdc129b
+stock,Python implementation #2,True,True,5.56,1660,562,266,0,read edit,1,ead92e365d1268d261c6747aa03cab5463a798be74520ebf10833ed94fda7d38
+stock,Data transformation #3,True,True,4.45,1667,483,257,0,,1,0aac795da2c8ba8eee677375c47c93efc1f1af04310eab3b8b52b182b4eddb1c
+stock,Missing information #3,True,True,3.23,1700,516,154,0,,1,51f83bec8a76aeac054ffe4e714497ad86237e816e4520c176a8794fbb6501c2
+stock,Failure detection #3,True,False,2.6,1619,752,73,0,read,1,bba1ae989bb1d31e55ed87568cfef2bf711d147af0812f7a3589d54164c8a3b2
+stock,Targeted code fix #3,True,True,3.16,1629,529,113,0,read edit,1,20125aeb484cb65cf0eca76680574bca28ed3091a71cf2cf8a0609f7faf19fd5
+stock,Cross-file edit #3,True,True,5.96,1645,582,358,0,read read edit,1,40b8570c7be021f27eb8596a4fd39c21717c6db9e4fb5e1f8517c2863bdc129b
+stock,Python implementation #3,True,True,5.89,1660,598,352,0,read edit,1,ead92e365d1268d261c6747aa03cab5463a798be74520ebf10833ed94fda7d38
+stock,Read and weighted tie,True,True,6.81,1703,595,422,0,read,1,ec6a9492759708e70ecc9439543529a821031431d114b91750f85aacab8bfefd
+stock,Long context 1,True,True,5.38,11470,9271,47,0,,1,7bbe38f31167fb970e08364d853a01db385edea7b5d0aee445a34c6073c3fc77
+stock,Long context 2,True,True,5.05,20787,9271,17,0,,1,fcda1a1bc9cb9f8143cb2660887e77946502708915a5c0c1a5c1dca51d37bb12
+stock,Long context 3,True,True,5.21,30074,9271,18,0,,1,f4c213d445d29fff7f287de55911405e96c8ba417bcbd3ac9776906260d07c19
+stock,Long context 4,True,True,5.53,39361,9291,11,0,,1,b607dd94ea6230a54263d080850f997fa46fe1f09d883fbc9efd234ac069e4f7
+stock,Long context 5,True,True,9.2,48642,18572,17,0,,1,bab1ab847d4a62fbf82cd4eb8f91b10901309185d8e30bd3585fbd93249cb9f7
+stock,Long context 6,True,True,25.23,11495,34283,637,1,,1,3d75fb27fe00f95fcaa11115f08c5e181e255a378478ec3ae604db77204d5352
+stock,Exact recall,True,True,61.56,11581,59,5157,1,,1,98a0f21f21e0d65434de813be481b45991b399d9b5721a7971468ab304b61a42

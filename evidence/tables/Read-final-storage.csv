@@ -1,0 +1,4 @@
+case,before_bytes,after_bytes,reclaimed_bytes,parts,messages
+reportonly-a,3255964,525828,2730136,20,24
+reportonly-b,3519800,530080,2989720,23,26
+reportonly-fresh,3366794,525418,2841376,21,25

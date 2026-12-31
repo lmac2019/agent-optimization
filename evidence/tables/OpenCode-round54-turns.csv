@@ -1,0 +1,55 @@
+case,task,hash,requested,route,seconds,evaluated,generated,calls,errors,edits,exit_codes,recovery,acceptance,peak
+installed-flatcfg,investigate,5daf361d3b6a,auto,high high,7.66,3666,317,1,0,0,,,,3737
+installed-flatcfg,repair,e0150800164f,auto,xhigh xhigh xhigh xhigh,13.05,4485,609,3,0,1,1 0,1,1,5002
+installed-flatcfg,review,5662864a3214,auto,high high,12.91,2253,837,2,0,0,0,,,6463
+reason-flatcfg,investigate,5daf361d3b6a,auto,low high high,8.21,3901,403,3,2,0,,,,3867
+reason-flatcfg,repair,e0150800164f,auto,xhigh xhigh xhigh low xhigh,14.2,6883,531,4,1,1,1 0,1,1,5029
+reason-flatcfg,review,5662864a3214,auto,low high high,7.61,2513,363,2,0,0,0,,,6400
+recover-flatcfg,investigate,5daf361d3b6a,auto,high high,4.85,3666,155,1,0,0,,,,3733
+recover-flatcfg,repair,e0150800164f,auto,xhigh xhigh xhigh xhigh xhigh,13.52,4943,527,4,0,1,1 0,1,1,4826
+recover-flatcfg,review,5662864a3214,auto,high high high,8.61,2284,484,2,0,0,0,,,6244
+both-flatcfg,investigate,5daf361d3b6a,auto,low high high high high,8.09,3957,358,4,3,0,None,,,3986
+both-flatcfg,repair,e0150800164f,auto,xhigh xhigh xhigh low,11.84,7291,356,3,0,1,1 0,1,1,4897
+both-flatcfg,review,5662864a3214,auto,low high high,5.81,2131,250,2,0,0,0,,,6260
+both-logscan,investigate,8ba74e4bf60e,auto,low high,9.42,4634,492,1,0,0,,,,4542
+both-logscan,repair,b6aaf56a4ddf,auto,xhigh xhigh xhigh low xhigh,13.22,9004,347,4,0,1,1 0,1,1,5776
+both-logscan,review,d78c2e4b8cba,auto,low high high,9.6,3098,506,2,0,0,0,,,7901
+recover-logscan,investigate,8ba74e4bf60e,auto,high high high,11.9,4570,714,2,1,0,None,,,4722
+recover-logscan,repair,b6aaf56a4ddf,auto,xhigh xhigh xhigh xhigh xhigh,15.04,6580,646,4,0,1,1 0,1,1,6486
+recover-logscan,review,d78c2e4b8cba,auto,high high,14.58,3285,943,2,0,0,0,,,8706
+reason-logscan,investigate,8ba74e4bf60e,auto,low high,6.37,4634,255,1,0,0,,,,4542
+reason-logscan,repair,b6aaf56a4ddf,auto,xhigh xhigh xhigh low,11.4,7893,208,3,0,1,1 0,1,1,5363
+reason-logscan,review,d78c2e4b8cba,auto,low high,4.97,1133,223,2,0,0,0,,,5826
+installed-logscan,investigate,8ba74e4bf60e,auto,high high,10.47,4503,596,1,0,0,,,,4542
+installed-logscan,repair,b6aaf56a4ddf,auto,xhigh xhigh xhigh xhigh,10.79,5555,320,3,0,1,1 0,1,1,5790
+installed-logscan,review,d78c2e4b8cba,auto,high high high,10.77,2753,640,2,0,0,0,,,7928
+installed-integrated,scope,6c0bda88a598,auto,high high high high low,8.38,4350,363,4,4,0,None None,,,2937
+installed-integrated,catalog,64f2b3fb52ca,auto,xhigh xhigh xhigh xhigh xhigh,12.56,4593,502,4,0,1,1 0,1,1,4932
+installed-integrated,events,73be673c9b83,auto,xhigh xhigh xhigh xhigh xhigh,8.28,2347,379,4,0,1,1 0,1,1,7684
+installed-integrated,audit,f4cba6d03114,auto,high high,7.59,5303,297,2,0,0,,,,8453
+installed-integrated,gate,b480a66f66e6,auto,low low low,7.47,6186,118,2,0,0,0 0,,,8776
+both-integrated,scope,6c0bda88a598,auto,low high high high,29.24,5704,2099,4,2,0,None,,,5895
+both-integrated,catalog,64f2b3fb52ca,auto,xhigh xhigh xhigh low,18.46,14376,472,3,0,1,1 0,1,1,8439
+both-integrated,events,73be673c9b83,auto,xhigh xhigh xhigh low,9.2,1795,457,3,0,1,1 0,1,1,9330
+both-integrated,audit,f4cba6d03114,auto,low high,5.47,2307,243,2,0,0,,,,9898
+both-integrated,gate,b480a66f66e6,auto,low low,4.53,550,215,2,0,0,0 0,,,10326
+reason-integrated,scope,6c0bda88a598,auto,low high high,36.98,5688,2777,3,1,0,,,,5691
+reason-integrated,catalog,64f2b3fb52ca,auto,xhigh xhigh xhigh low,21.58,15376,724,3,0,1,1 0,1,1,9333
+reason-integrated,events,73be673c9b83,auto,xhigh xhigh xhigh low,10.05,1362,552,3,0,1,1 0,1,1,10273
+reason-integrated,audit,f4cba6d03114,auto,low high,13.85,2738,955,2,0,0,,,,10977
+reason-integrated,gate,b480a66f66e6,auto,low low,4.77,1272,203,2,0,0,0 0,,,12080
+reason-integrated-b,scope,6c0bda88a598,auto,low high high high high,35.74,5972,2623,7,5,0,None,,,6157
+reason-integrated-b,catalog,64f2b3fb52ca,auto,xhigh xhigh xhigh low,18.11,15038,404,3,0,1,1 0,1,1,9052
+reason-integrated-b,events,73be673c9b83,auto,xhigh xhigh xhigh low,8.49,1181,328,3,0,1,1 0,1,1,9809
+reason-integrated-b,audit,f4cba6d03114,auto,low high,7.5,2251,303,2,0,0,,,,10526
+reason-integrated-b,gate,b480a66f66e6,auto,low low low,5.07,607,150,2,0,0,0 0,,,10854
+both-integrated-b,scope,6c0bda88a598,auto,low high high,53.51,5648,3188,3,1,0,None,,,5645
+both-integrated-b,catalog,64f2b3fb52ca,auto,xhigh xhigh xhigh low,20.84,16507,414,3,0,1,1 0,1,1,9454
+both-integrated-b,events,73be673c9b83,auto,xhigh xhigh xhigh low,11.97,1789,480,3,0,1,1 0,1,1,10343
+both-integrated-b,audit,f4cba6d03114,auto,low high,13.9,2288,853,2,0,0,,,,10941
+both-integrated-b,gate,b480a66f66e6,auto,low low,4.04,1148,124,2,0,0,0 0,,,11873
+installed-integrated-b,scope,6c0bda88a598,auto,high high,28.68,5568,2001,2,0,0,,,,5731
+installed-integrated-b,catalog,64f2b3fb52ca,auto,xhigh xhigh xhigh xhigh,13.27,8035,456,3,0,1,1 0,1,1,8382
+installed-integrated-b,events,73be673c9b83,auto,xhigh xhigh xhigh xhigh,8.47,424,399,3,0,1,1 0,1,1,9220
+installed-integrated-b,audit,f4cba6d03114,auto,high high,8.58,2152,496,2,0,0,,,,9895
+installed-integrated-b,gate,b480a66f66e6,auto,low low,9.59,7816,214,2,0,0,0 0,,,10504

@@ -1,0 +1,12 @@
+case,setting,pace,seconds,longest_s,peak_input,applied,summaries,prompt_evaluated,decoded,checks,shell_ok,tool_attempts
+standard-fast,Default,rapid,102.62,15.53,53174,2,3,146871,2350,19/19,3,3
+early-clean,40% on demand,rapid,89.24,16.03,40098,2,2,118218,2302,19/19,3,4
+earlybg-fast,40% background,rapid,103.7,14.99,43393,3,3,146987,2623,19/19,3,3
+late-fast,Default on demand,rapid,89.71,18.9,53162,2,2,112233,2431,19/19,3,4
+earlybg-paced,40% background,7s,82.0,9.33,43286,3,3,146839,2412,19/19,3,3
+late-paced,Default on demand,7s,84.65,15.54,53246,2,2,111368,1861,19/19,3,3
+early-paced,40% on demand,7s,81.81,15.16,39541,2,2,117386,1508,19/19,3,3
+standard-paced,Default,7s,81.7,14.97,53193,2,3,146886,2298,19/19,3,3
+early-filtered,Filtered log,rapid,82.38,16.93,42832,2,2,112166,1951,19/19,3,3
+early-raw,Full log,rapid,83.59,15.28,39737,2,2,117597,1913,19/19,3,3
+early-final,Final profile,rapid,84.34,17.2,39625,2,2,117754,1955,19/19,3,3

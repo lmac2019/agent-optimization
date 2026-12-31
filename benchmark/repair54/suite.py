@@ -1,0 +1,6 @@
+def suite():
+ run('warm','Return only READY. No tools.')
+ spec=('When filtering flat files, sort all matching filenames before taking the limit. Report truncation only when the total exceeds the limit. Preserve checked, total and validation. Only the matches and truncated expressions may change.' if kind=='flatcfg' else "The log scanner must count each occurrence once and update the last line of each group, retaining the first line and severity order. Only correct the right sides of the two item updates for last and count. Keep += for the counter.")
+ sid,_=run('investigate',f'Read {name} then investigate the reported regression against this contract. {spec} Identify the two likely causes in up to 60 words. Read only the source, no edits or shell yet.')
+ run('repair',f'Fix the regression in {name}. Run exactly "python -B -I check.py" first to reproduce. Use its actual failures to repair the two expressions in {name} using the edit tool. {spec} Rerun the same command after editing. No other commands or files. Give the observed before and after test results in one sentence.',sid)
+ run('review',f'Read {name} then review the final implementation against the contract. Run "python -B -I check.py" once for final verification. No edits or other commands. In two bullets report the actual test result and one edge case that is still untested.',sid)

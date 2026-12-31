@@ -1,0 +1,7 @@
+workload,setup,turns,passed,timeouts,seconds,calls,peak,model_requests,prompt_eval,decoded,summaries,incomplete,paired,paired_seconds,paired_output
+Core tasks,plain,16,12,4,147.96,129,1343,84,4376,10430,0,4,12,27.96,1954
+Core tasks,live,16,16,0,30.0,10,1922,24,7776,1469,0,0,12,18.54,917
+Long chat,plain,20,20,0,128.53,0,55919,24,205634,3252,4,0,20,128.53,677
+Long chat,live,20,20,0,122.03,0,38633,22,242937,1617,2,0,20,122.03,452
+Fresh tasks,plain,12,12,0,28.78,2,884,14,532,2216,0,0,12,28.78,2216
+Fresh tasks,live,12,12,0,18.11,2,1451,14,3252,1043,0,0,12,18.11,1043

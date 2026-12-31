@@ -1,0 +1,97 @@
+case,timeout,task,seconds,tool_calls,successful_reads,requested,outgoing,peak_input,output,compactions,passed
+plain-1,0,pair,1.86,2,notes.txt flags.txt,Default,primary low | primary low,916,109,0,1
+plain-1,0,reuse,0.82,0,,Default,primary low,1006,38,0,1
+plain-1,0,refresh,1.02,1,notes.txt,Default,primary low | primary low,1129,43,0,1
+plain-1,1,report,30,31,,Default,timeout,,,,0
+live-1,0,pair,2.67,2,notes.txt flags.txt,Default,primary low | primary low,1645,175,0,1
+live-1,0,reuse,0.66,0,,Default,primary low,1725,22,0,1
+live-1,0,refresh,1.71,1,notes.txt,Default,primary low | primary low,1922,93,0,1
+live-1,0,report,1.95,0,,Default,primary low,1389,87,0,1
+live-1,0,rate,0.84,0,,Default,primary low,1383,15,0,1
+live-1,0,debug,3.16,0,,Default,primary xhigh,1398,143,0,1
+live-1,0,advice,1.15,0,,Default,primary low,1382,71,0,1
+live-1,0,mixed,3.63,1,flags.txt,Default,primary low | primary low,1551,185,0,1
+live-2,0,pair,1.48,2,notes.txt flags.txt,Default,primary low | primary low,1495,81,0,1
+live-2,0,reuse,0.44,0,,Default,primary low,1555,9,0,1
+live-2,0,refresh,0.91,1,notes.txt,Default,primary low | primary low,1649,34,0,1
+live-2,0,report,1.77,0,,Default,primary low,1389,77,0,1
+live-2,0,rate,0.89,0,,Default,primary low,1383,17,0,1
+live-2,0,debug,3.43,0,,Default,primary xhigh,1398,179,0,1
+live-2,0,advice,1.2,0,,Default,primary low,1382,78,0,1
+live-2,0,mixed,4.11,3,flags.txt,Default,primary low | primary low | primary low | primary low,1627,203,0,1
+plain-2,0,pair,2.56,2,notes.txt flags.txt,Default,primary low | primary low,1087,173,0,1
+plain-2,0,reuse,0.6,0,,Default,primary low,1146,20,0,1
+plain-2,0,refresh,2.18,1,notes.txt,Default,primary low | primary low,1343,129,0,1
+plain-2,1,report,30,34,,Default,timeout,,,,0
+plain-1,0,rate,1.21,0,,Default,primary low,820,81,0,1
+plain-1,0,debug,3.74,0,,Default,primary low,834,279,0,1
+plain-1,0,advice,4.37,0,,Default,primary low,819,329,0,1
+plain-1,1,mixed,30,28,flags.txt flags.txt flags.txt flags.txt,Default,timeout,,,,0
+plain-2,0,rate,1.14,0,,Default,primary low,818,75,0,1
+plain-2,0,debug,3.28,0,,Default,primary low,832,251,0,1
+plain-2,0,advice,5.18,0,,Default,primary low,817,427,0,1
+plain-2,1,mixed,30,30,flags.txt flags.txt,Default,timeout,,,,0
+plain-long1,0,memo,0.68,0,,Default,primary low,829,22,0,1
+plain-long1,0,p1,3.96,0,,Default,primary low,10017,11,0,1
+plain-long1,0,p2,4.17,0,,Default,primary low,19194,11,0,1
+plain-long1,0,p3,4.21,0,,Default,primary low | compaction low,28371,11,0,1
+plain-long1,0,p4,12.94,0,,Default,primary low,37549,11,0,1
+plain-long1,0,p5,4.16,0,,Default,primary low,46743,10,0,1
+plain-long1,0,p6,4.15,0,,Default,primary low,55919,11,0,1
+plain-long1,0,p7,16.08,0,,Default,primary low,37988,87,1,1
+plain-long1,0,p8,4.05,0,,Default,primary low | compaction low,47241,11,1,1
+plain-long1,0,recall,11.34,0,,Default,primary low,47283,108,1,1
+live-long1,0,memo,0.44,0,,Default,primary low,1406,6,0,1
+live-long1,0,p1,3.77,0,,Default,primary low,10578,11,0,1
+live-long1,0,p2,3.86,0,,Default,primary low,19755,11,0,1
+live-long1,0,p3,4.03,0,,Default,primary low,28932,11,0,1
+live-long1,0,p4,4.18,0,,Default,primary low,38110,10,0,1
+live-long1,0,p5,31.52,0,,Default,compaction low | primary low,11068,9,1,1
+live-long1,0,p6,3.86,0,,Default,primary low,20243,10,1,1
+live-long1,0,p7,3.92,0,,Default,primary low,29418,9,1,1
+live-long1,0,p8,3.91,0,,Default,primary low,38593,9,1,1
+live-long1,0,recall,1.11,0,,Default,primary low,38633,62,1,1
+live-long2,0,memo,1.01,0,,Default,primary low,1406,55,0,1
+live-long2,0,p1,4.09,0,,Default,primary low,10627,39,0,1
+live-long2,0,p2,3.82,0,,Default,primary low,19832,5,0,1
+live-long2,0,p3,4.33,0,,Default,primary low,29003,35,0,1
+live-long2,0,p4,4.11,0,,Default,primary low,38205,9,0,1
+live-long2,0,p5,30.59,0,,Default,compaction low | primary low,11023,24,1,1
+live-long2,0,p6,3.84,0,,Default,primary low,20213,10,1,1
+live-long2,0,p7,3.98,0,,Default,primary low,29388,10,1,1
+live-long2,0,p8,3.99,0,,Default,primary low,38564,9,1,1
+live-long2,0,recall,1.67,0,,Default,primary low,38604,108,1,1
+plain-long2,0,memo,0.59,0,,Default,primary low,829,18,0,1
+plain-long2,0,p1,3.76,0,,Default,primary low,10013,11,0,1
+plain-long2,0,p2,3.85,0,,Default,primary low,19190,11,0,1
+plain-long2,0,p3,3.94,0,,Default,primary low | compaction low,28367,10,0,1
+plain-long2,0,p4,9.95,0,,Default,primary low,37544,11,0,1
+plain-long2,0,p5,3.98,0,,Default,primary low,46738,11,0,1
+plain-long2,0,p6,3.97,0,,Default,primary low,55915,11,0,1
+plain-long2,0,p7,15.82,0,,Default,primary low,37987,91,1,1
+plain-long2,0,p8,4.42,0,,Default,primary low | compaction low,47244,47,1,1
+plain-long2,0,recall,12.51,0,,Default,primary low,47322,163,1,1
+live-fresh1,0,window,0.94,0,,Default,primary low,1396,53,0,1
+live-fresh1,0,trade,1.55,0,,Default,primary low,1412,103,0,1
+live-fresh1,0,review,3.63,0,,Default,primary high,1404,199,0,1
+live-fresh1,0,logic,0.68,0,,Default,primary low,1404,25,0,1
+live-fresh1,0,learn,1.74,0,,Default,primary low,1392,128,0,1
+live-fresh1,0,config,1.07,1,flags.txt,Default,primary low | primary low,1451,55,0,1
+plain-fresh1,0,window,1.25,0,,Default,primary low,818,83,0,1
+plain-fresh1,0,trade,1.81,0,,Default,primary low,834,132,0,1
+plain-fresh1,0,review,1.88,0,,Default,primary low,826,139,0,1
+plain-fresh1,0,logic,0.64,0,,Default,primary low,826,26,0,1
+plain-fresh1,0,learn,8.19,0,,Default,primary low,814,714,0,1
+plain-fresh1,0,config,1.63,1,flags.txt,Default,primary low | primary low,884,102,0,1
+plain-fresh2,0,window,1.15,0,,Default,primary low,818,73,0,1
+plain-fresh2,0,trade,1.39,0,,Default,primary low,834,94,0,1
+plain-fresh2,0,review,3.43,0,,Default,primary low,826,280,0,1
+plain-fresh2,0,logic,0.9,0,,Default,primary low,826,49,0,1
+plain-fresh2,0,learn,5.24,0,,Default,primary low,814,449,0,1
+plain-fresh2,0,config,1.27,1,flags.txt,Default,primary low | primary low,884,75,0,1
+live-fresh2,0,window,1.01,0,,Default,primary low,1396,61,0,1
+live-fresh2,0,trade,1.64,0,,Default,primary low,1412,115,0,1
+live-fresh2,0,review,2.84,0,,Default,primary high,1404,132,0,1
+live-fresh2,0,logic,0.62,0,,Default,primary low,1404,21,0,1
+live-fresh2,0,learn,1.37,0,,Default,primary low,1392,98,0,1
+live-fresh2,0,config,1.02,1,flags.txt,Default,primary low | primary low,1449,53,0,1

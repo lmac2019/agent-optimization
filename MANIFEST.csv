@@ -1,0 +1,186 @@
+path,bytes,sha256,provenance
+.gitignore,132,e339d814e29d96edccdb95e6d9c46dcd91a07fcf3ffaa98eb7c9bff0108da23b,Project distribution
+benchmark/focus53/analyze.py,1724,b02cf63025b84f80168a12d7fd1128c36f0813e35def9c5ecba2161fe0730e84,"Historical experiment source, archival replay"
+benchmark/focus53/bench.py,1363,95b925d0c7f142ee97dd516b44436ecac5a3f1fdf211ac308a10bb0a2b534099,"Historical experiment source, archival replay"
+benchmark/focus53/measure.py,1655,2371df982e2664d23aba21becfbff6896072327dddaa92e659cf075d1d8d1259,"Historical experiment source, archival replay"
+benchmark/focus53/memorycheck.py,2040,e9ab4737eb2ef53be57465af11feef97802da19563fa87f889c564f4cceca1f9,"Historical experiment source, archival replay"
+benchmark/focus53/memtest.py,1304,04d4c41eaa12f4f4853170012761d02bd0a96be64647f1b65920e71e10913575,"Historical experiment source, archival replay"
+benchmark/focus53/run.py,8718,06121077756ca7da011642a5acecedab3e1376cf3b4f686a521d1b577e330379,"Historical experiment source, archival replay"
+benchmark/focus53/score.py,4465,43d85d01f185deb82dbc79fe23a023293d973e71af385c048c1ec2a027c7e7d0,"Historical experiment source, archival replay"
+benchmark/focus53/serve.py,1261,9a0ec8ce83cb9082d0da4d93535ade6d685bf9555614d9fb9b3065ace476ec54,"Historical experiment source, archival replay"
+benchmark/focus53/staged.py,6851,632552dcb1fbb1d8e6a04cd0ff689df08e0fffb7ccae90c4ed1d89f0a72bb3ab,"Historical experiment source, archival replay"
+benchmark/focus53/suite.py,3895,90b35f8a1408c13361d3d817ad079fc2a007f36003afc96e79d630f1355271d8,"Historical experiment source, archival replay"
+benchmark/focus53/tune.py,747,6f46a8e3f8a731f791b69bbc21aee05b45c1d64313bddf3eb810a9f1cea1f202,"Historical experiment source, archival replay"
+benchmark/focus53/verify.mjs,2463,0df8bd01e3de22e5a65428a67cb59211994d31e6432449bdb9e70ea8db479b20,"Historical experiment source, archival replay"
+benchmark/historical/abclient.py,4063,727258fa853813fc136bc3e4edb66e6919fa356aeafb02c165ccb0a806f531ba,"Historical experiment source, archival replay"
+benchmark/historical/abpair.py,694,fb5159aad72e94851af0b187e172e62ce1ac6442f33c2b62dbd6c39a1b953f88,"Historical experiment source, archival replay"
+benchmark/historical/abreport.py,3428,4e0a6cd386b33fe44248375e550ac03bb2c15c814e51a83fd272d26d2c2bcc2d,"Historical experiment source, archival replay"
+benchmark/historical/abrun.py,2215,b9befda4d75401b97b32988915c43abe4835f7b53d19b80b129acfc02f9714ee,"Historical experiment source, archival replay"
+benchmark/historical/abserver.py,3267,16fa7d054f1dea86cb5c7618a97fc814e1b50d6d79f92a0430c65b124dde889b,"Historical experiment source, archival replay"
+benchmark/historical/abtasks.py,7894,bb8aa64dfc439b44734749d8d97ad543a717423590c05b6aacbabc5f372a3a83,"Historical experiment source, archival replay"
+benchmark/historical/adaptive-effort.js,4042,78655f321daf4b4dc07d0e15eef861815eec6ca2cd44119fa92df6625c66975a,"Historical experiment source, archival replay"
+benchmark/historical/check45.mjs,2295,f86237bd9440668f1ea799c6b5134574345ad80b82d6c64deb454551b08ecee1,"Historical experiment source, archival replay"
+benchmark/historical/checkretry.py,5546,7b6498b8afe11999141cae0e46a1124470d2d3239373a1fc0fa170950d1ca6eb,"Historical experiment source, archival replay"
+benchmark/historical/grade44.py,5533,8ea5cf14c03519140ac325b34da4e0c77761e8be7ad10ab613c6ee7dbcf8bbd0,"Historical experiment source, archival replay"
+benchmark/historical/match44_pair.py,1050,f6bb4858e2f2ed712eed6a7b2b0f6acf1c98b1b79bdd230b394053b3a60bbcd8,"Historical experiment source, archival replay"
+benchmark/historical/match44_run.py,13301,84df88fae2bfe91c792e800cf48a192cd6525ebf59932cf6dc30305393fcf455,"Historical experiment source, archival replay"
+benchmark/historical/match44_server.py,4487,5deb5435dfa5950a26bf9921763ace422b628e26dec8312750395adbfdc5fa22,"Historical experiment source, archival replay"
+benchmark/historical/report44.py,1764,e54cd122cf07a8b60e9daa01dc768f768dd2abf66c0bc407bc85b73c4e3c5ef1,"Historical experiment source, archival replay"
+benchmark/historical/retry-guard.js,3251,eb49f66557ede638d65a5838694957e3c62831562d887c80d36df3331622e439,"Historical experiment source, archival replay"
+benchmark/historical/route_unit.mjs,2636,af5f0d292506d0dfd6fabf8067e583e23449d2249347831304c85930ba67381e,"Historical experiment source, archival replay"
+benchmark/historical/scoring44.py,1200,b2d79b2e25dfb2c096a1399cad353695793dc5167a424a8942607b0d009a202c,"Historical experiment source, archival replay"
+benchmark/historical/terminal-filter.js,3993,f28e0152684b20c0cd40018aa7134fdb95ca9c278775fcaacd52d6be667e94ef,"Historical experiment source, archival replay"
+benchmark/historical/test43.py,2748,9cbd691aaa4d098de20be59ffb6f92302a3b142cc103e813bd35c126eb092833,"Historical experiment source, archival replay"
+benchmark/historical/test_flatcfg.py,962,428d41ad09cd6594d282aa67016ab6989bbb93a9049d5dc6307a3d47c14f83cc,"Historical experiment source, archival replay"
+benchmark/historical/tok44.py,983,b8ed85f8c796d8e1e6bd72abb0f27d25331b89dc18db182bd47bd5baff9aee4c,"Historical experiment source, archival replay"
+benchmark/reliability51/check.mjs,1851,e6769ff031b4b34960ff95b0d303a5deaf1ebdb1a34f92f0714d910e3418c401,"Historical experiment source, archival replay"
+benchmark/reliability51/run.py,7965,c958e564b005640c6f869f2c3e1ee80274222ff9d35d6850aa45845a087c8df2,"Historical experiment source, archival replay"
+benchmark/reliability51/score.py,3609,2a669d44020687d39eb778e082c8c9f058ecd7f8d17395f596733d8a66e6daef,"Historical experiment source, archival replay"
+benchmark/reliability51/serve.py,1261,9a0ec8ce83cb9082d0da4d93535ade6d685bf9555614d9fb9b3065ace476ec54,"Historical experiment source, archival replay"
+benchmark/reliability51/staged.py,6851,632552dcb1fbb1d8e6a04cd0ff689df08e0fffb7ccae90c4ed1d89f0a72bb3ab,"Historical experiment source, archival replay"
+benchmark/reliability51/suite.py,2427,311ba833f1a8e6c1c1e66a3dac21063626a807050800f326aa3be429a5cd00ef,"Historical experiment source, archival replay"
+benchmark/repair54/accept.py,1490,b381c7bca444e05ce1a1864c26bb447d0df17ae7cce67187cddd80c9c1dfce25,"Historical experiment source, archival replay"
+benchmark/repair54/bench.py,1363,082a8da883daac679bffb40e448fd98f54847542a9631c6e9729b85efc2a3c15,"Historical experiment source, archival replay"
+benchmark/repair54/check.py,2498,5bdacb473224bf1032cc22fc4fcda125dfcd146496209d5d04b074405ba9a684,"Historical experiment source, archival replay"
+benchmark/repair54/compare.py,1305,cbb31b112b003c2363e80e8a8f04d060a4a38fc590932d7a5869955689fab490,"Historical experiment source, archival replay"
+benchmark/repair54/fixtures.py,697,16ad28924bb4681a61806e9afe8d4846081a1fe399a68f4607a00a8a180388ec,"Historical experiment source, archival replay"
+benchmark/repair54/gate.py,2506,b900a288eb523531d50308e403909fe39fd3afcbf156094d81e2cca03dfb294b,"Historical experiment source, archival replay"
+benchmark/repair54/grade.py,3641,ace76d2d2db8058b1cbf20a80df025366b1773874b443f934ed52d447b6d414a,"Historical experiment source, archival replay"
+benchmark/repair54/integrated.py,1645,f14127c12c8edc718b2ce67cc370b2cc4184f93d3a443369a35ddaba3be8f669,"Historical experiment source, archival replay"
+benchmark/repair54/quality.py,1722,43334c540993188437c648ffe10c372dd4de9db2d055d733f761b9cb06d0e484,"Historical experiment source, archival replay"
+benchmark/repair54/route.mjs,2010,b1b945645d6d6e44c87dbb4e0a37b9c3ce664d5d216d71f05c6479ca6afbcdb3,"Historical experiment source, archival replay"
+benchmark/repair54/run.py,9183,2e80de6decc95978a34f2f0f2816f632c8b981187da33f447d9fa371a6e3b7f9,"Historical experiment source, archival replay"
+benchmark/repair54/serve.py,1261,9a0ec8ce83cb9082d0da4d93535ade6d685bf9555614d9fb9b3065ace476ec54,"Historical experiment source, archival replay"
+benchmark/repair54/staged.py,6851,632552dcb1fbb1d8e6a04cd0ff689df08e0fffb7ccae90c4ed1d89f0a72bb3ab,"Historical experiment source, archival replay"
+benchmark/repair54/suite.py,1359,45eab807f076c22c2d58fc659f650034e6760718f4c23e3b186e4738c69e7b2f,"Historical experiment source, archival replay"
+benchmark/round55/binary.json,118,65e2e8790195d2a9f2e3580d958ccea0ec5824b1882e8a97079bb39012717126,Round 55 replay package
+benchmark/round55/cases.py,10204,15812e0a392257b335848cc914af2cf239a0307c18b40fed7978d3ce522fd84b,Round 55 replay package
+benchmark/round55/controller.py,5825,2ba4f7d10e8aff4429c6e79cb2d8e40358c77d064b90100f625ae2419f1711e3,Round 55 replay package
+benchmark/round55/local_run.py,18395,7c9b10c1931e7b358262b6dd8fa239862d1412e991369a5f11aadee0f58452e6,Round 55 replay package
+benchmark/round55/regrade.py,2010,ce65628afdf51c7c4b29b595f58a1aea871cef42bdd22d5dcda0c33e5581a133,Round 55 replay package
+benchmark/round55/REPLAY.md,2379,0da9ec5df5632f858a706c0fcd21134174c4d79efb271c68bd1e180009cfa811,Round 55 replay package
+benchmark/round55/round54-fixtures/summary.csv,947,9ac704f0a795c4f7942f94ad300898b6b717669dcdd5e7797b6f89331a20e82c,"Round 55 replay package, Round 54 fixture"
+benchmark/round55/round54-fixtures/timings.txt,17413,058c578f9a926a5817f4a188e0d6e24d9959d8d5ec4820bff1c654af6a689348,"Round 55 replay package, Round 54 fixture"
+benchmark/round55/round54-fixtures/turns.csv,5053,9f5e9da55d3f5b9932240fd7446c8290247fd7085f398fd9079ff24378fe5311,"Round 55 replay package, Round 54 fixture"
+benchmark/round55/round55.csv,1112,671d680690dd03dd0ab96b48388edb91d9332ec778adcb8c35e459fc2f092f08,"Prior sanitized release, Round 55 file"
+benchmark/round55/run-01/alerts-candidate-1/delivery.py,101,5fd76f2d77ea69ffdf2aab20a1adc12dfae6959068b502f64e9ad098f67d6595,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/alerts-candidate-1/levels.py,54,d7a9ec606338524ec4974ea082bbfe2722862d7288ac0485a050000022b04d70,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/alerts-installed-1/delivery.py,194,817b1ec8144d8d1f13fccea22019ffc2e788c2427209edbc73d6375b11b94864,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/alerts-installed-1/levels.py,59,f054a1907c511795ba1e371dd75de222a1d293488b657a564928d4ba48e87e16,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/billing-candidate-1/amounts.py,83,748d19773e08d041a2fc27fd7489f574b448cc99f064a8c461bac7d79d3b1a5f,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/billing-candidate-1/summary.py,127,c116c5ff89643aa925f909771dca39e19551b5c668c2271eb1154c17cdc17d0e,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/billing-installed-1/amounts.py,46,7937cf0f31878b7754564f8d7cbd60675d2fe784daa63a0001909cf07d128d4a,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/billing-installed-1/summary.py,60,ff28fd62e5d4be473011d3cfe79f7eeb54119ee7dba1e9c584486a48f2e558b6,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/dispatch-candidate-1/labels.py,51,7fc04976ab12fe9991967d9d66dc0340e8ba6d3cd15c44e597e9aff1ae2d19d4,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/dispatch-candidate-1/lookup.py,62,e82c3b1c4e884403b9d4b94bb1fbf2ade3a07ab4b148c526c4cfff36367846a2,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/dispatch-installed-1/labels.py,43,1a8ba435bca96c5b244d93f6fe213232d9928eb2e41a4d3ba0b0237499926851,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/dispatch-installed-1/lookup.py,54,52df4cc2496d7a8e23146d2867b887a7ca5ba7a5eef1027bd14136af8bfa2bdd,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/regraded.json,19467,c372b3da6f37ee4a1fd646906897951b22112dc0fb2ce23ff9595ddaaaa408e5,"Round 55 archive, projected scored attempts"
+benchmark/round55/run-01/results.json,15893,d5bec8747b5ca5d2494a77093d0c547601ee8a8666724c5d633d69685936f51e,"Round 55 archive, projected scored attempts"
+benchmark/round55/run-01/transit-candidate-1/totals.py,108,f48a23648b717eb147f3c3a178cf4cdb1b71792fba4a779ac381f59784a5f81e,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/transit-candidate-1/units.py,78,db3dab64e81fa63bf80edeacb3394ff08d45664e2fc2196cf3799ea3660c411c,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/transit-installed-1/totals.py,72,c7d2f08f0e72620884fe8f26b32513d23ff20403fbc9d36f748169741f16c406,Round 55 checked synthetic source snapshot
+benchmark/round55/run-01/transit-installed-1/units.py,48,ce868733008648e514ac5b319bc23230a936e3c65be44ef9eae44c32a45f5c02,Round 55 checked synthetic source snapshot
+benchmark/round55/source-hashes.json,949,8cd6d02d4c3f8252cbf4e31811d08723a1f36fafc94d40e0c7da703747b48b39,"Round 55 archive, launcher and plugin identity check"
+benchmark/round55/summarize.py,4248,3bb06bfc193cbb5c1a540d3f6ce0667926d554dbe0622c289a31a2320bdec971,Round 55 replay package
+benchmark/round55/test_cases.py,2152,bb3ca336219e0d37ec4fdb395220eb91bf65a09b33284425fb3019b76ce5e5de,"Prior sanitized release, Round 55 file"
+benchmark/round55/test_offline.py,7092,2bd0becbbdd941351178023e6b49a7239309ecef3001fad6041a1eca206b59ac,Round 55 replay package
+benchmark/routing52/bench.py,1363,95b925d0c7f142ee97dd516b44436ecac5a3f1fdf211ac308a10bb0a2b534099,"Historical experiment source, archival replay"
+benchmark/routing52/check.mjs,1848,f037e70e9b4533964f1e4079230d9a011ddea54da616b5acb1e8df49fcd26950,"Historical experiment source, archival replay"
+benchmark/routing52/compare.py,1798,1f61941f40f0a2985fded1495d8b49728204991450bdeece5bd75e2455ff1e12,"Historical experiment source, archival replay"
+benchmark/routing52/run.py,7965,e2954164b6c4da3f167572a27ddb09ccddb99fbb37934d24c7951e497cb380b3,"Historical experiment source, archival replay"
+benchmark/routing52/score.py,3962,308c4626974db3e03b29575d806c44607ab42f86d1a79de91e1d6c2c0c7957fd,"Historical experiment source, archival replay"
+benchmark/routing52/serve.py,1261,9a0ec8ce83cb9082d0da4d93535ade6d685bf9555614d9fb9b3065ace476ec54,"Historical experiment source, archival replay"
+benchmark/routing52/staged.py,6851,632552dcb1fbb1d8e6a04cd0ff689df08e0fffb7ccae90c4ed1d89f0a72bb3ab,"Historical experiment source, archival replay"
+benchmark/routing52/suite.py,2911,d809c2b1c6a18078f9f26d706d4268dc7573e980617b874e62da1df296d25300,"Historical experiment source, archival replay"
+benchmark/vision50/guard.py,794,6bd14b1ae0f1a7c89873caba433cfa2826c4017a0040f21e2a1aa42efc1a97d6,"Historical experiment source, archival replay"
+benchmark/vision50/tests.py,3854,8319725ad98529a0a801b59291b7bd67f59d541a41aac8db243cad49c0ccb996,"Historical experiment source, archival replay"
+COVERAGE.md,6164,8bc6455eeb058563833efda227b1b261be0c8605a441b323a09f6fbedab81855,Release index based on explicit tracker labels and evidence names
+docs/comparisons/git-and-npm.md,2942,cd0ff42efb6c77c8d435b73a21acf29dc4217f144fbe4fe3caeb717b998d4ec7,Local measurement report or projected comparison evidence
+docs/comparisons/headroom.md,4257,fe5bfafac196a8e7cbbd50a5d871ea7a38f932e512ce949acf2b351de31adea6,Local measurement report or projected comparison evidence
+docs/comparisons/json-control.md,1830,a62fa1aa3f35e9ec7ca7f9354a76e2074b1f3c4adb1bb6a0a2f72c5ffd809c5f,Local measurement report or projected comparison evidence
+docs/comparisons/qwen-replay.md,4073,870219715d8f5b5bdb4d7d961c5b94082bac427b1068ef24862c2b3a8b0a0cfe,Local measurement report or projected comparison evidence
+docs/comparisons/README.md,2498,eb4f5b005d2a94bae0b4d6a4a33999808bab471874b6bb8c29e78c1bec1c40f8,Local measurement report or projected comparison evidence
+docs/comparisons/terminal.md,3705,a5652f91f7fe6b6b80ed6561f95275fea3ed14a808dc5799fb6abdd5fca24c5f,Local measurement report or projected comparison evidence
+docs/desktop-guide.md,10039,ec6b61fae56233a6d6ed297fe86cf7f80399c08b43eb1c3497278afe25c6ece7,Workflow desktop guide
+docs/opencode-offline-verification.md,1096,6c5ce3db8d14192cae56a9f20507855ffb10577e3b28898a4e4bda83f7765ca4,OpenCode offline verification notes
+docs/optimization-history.md,103221,9afa68944742de4901d0f41b9d9395c79220e3ddb33491b98e4dff8fa6de1e2f,Workflow optimization tracker
+docs/reproduce-on-another-interface.md,2383,4fe36b2038f2c9c2d474afbfac2b1c10ba4eee881f86fce4b9219e47644c3589,Portable comparison protocol
+docs/results-53-55.md,4996,9034d05e1b3010fe546cc0ed043905e550adee9ea080da07c7faee2a5c3b2e06,"Prior sanitized results, rounds 53–55"
+docs/round-55.md,4698,0cb66fa2696b414e575a14a0f9e477210f6bdc36f306451bb92e2d50b971c1a1,Round 55 report
+docs/round-56.md,3952,bb4d86226f20d3d7b039e82bdb11e6021aab6331f9bb7e539f7d0a74946fbd5f,Local measurement report or projected comparison evidence
+docs/technical-recall.md,857,e7501ca6a3587cf2e7d54a72f68a2aabc39d02343080125971db628786aa3506,"Workflow recall guide, condensed technical extract"
+evidence/qwen-comparison.csv,1473,fe642c6dd750bc34271c103c0197fa76fdcf8f6251ad4e147c560a20e61579fe,Local measurement report or projected comparison evidence
+evidence/tables/Adaptive-compaction.csv,6641,cf161a3ef1748a4d59705047443a66847c8ecc7e3a94c5a3596696172bf4f42f,"Historical benchmark output, tabular projection"
+evidence/tables/benchmark.csv,1605,7e3f0636e02bb0534cd5bf145a4758a25a6dd518da68915dc07ff6e2ebb2b850,"Historical benchmark output, tabular projection"
+evidence/tables/Build-test-storage.csv,520,d7c0f2ccb4c29e022eb0e5bc80062df9600840e3a9e074a7adc48df7683503e9,"Historical benchmark output, tabular projection"
+evidence/tables/Build-verification.csv,3828,46060555aef2ee6a918566d63e2d758578e43995f1e5014c13ddfa49e7bef3b8,"Historical benchmark output, tabular projection"
+evidence/tables/Checkpoint-summary.csv,602,09cc19c0d5178bf69623a0a8b5061e83cfaab413ef61a21644680c6899ac60a9,Workflow aggregate evidence
+evidence/tables/Checkpoint-turns.csv,2305,60b801a765c81e43ccddf258274a42b63984f5d32c79167e251220fafe83e42e,Workflow aggregate evidence
+evidence/tables/Command-filter.csv,496,1a1cc68ec3436257078d87fd0a112650877eccdea01d3bfdf211af0cb986362a,"Historical benchmark output, tabular projection"
+evidence/tables/Compaction-matrix.csv,938,97b5f2a17dd6a68911ead9b980debe3fb13b72f442582781079b9560867f11d8,"Historical benchmark output, tabular projection"
+evidence/tables/Comparison-runs.csv,500,87e8ca685d238300f54ba027aa9cb3a21deddcc7acb30e51a0e18f070d1bead8,"Historical benchmark output, tabular projection"
+evidence/tables/Comparison-storage.csv,758,e648a51c316fea65cf63e29535c82fe09d74bd5926a8a7eab963509c40e3f161,"Historical benchmark output, tabular projection"
+evidence/tables/Comparison-summary.csv,568,75b0ff0d1d28ffdb6641d21641fcec536713eb7b9ec0b8fdd22f46f636de9d05,"Historical benchmark output, tabular projection"
+evidence/tables/Comparison-tokens.csv,388,ed4fc27bd3a21969dd5edf0d563fd2dadd7d67091f7058638c58dac95c84d28d,"Historical benchmark output, tabular projection"
+evidence/tables/Comparison-turns.csv,6187,f5881138ff3026df46dfcefd378b360565a66060a30f4302e081cc72b19b76f0,"Historical benchmark output, tabular projection"
+evidence/tables/Filtered-Qwen4.csv,627,803b6a9db6e1804acdec9588e68eaa36ee9ec801b138ac3b801d54039bc84e72,"Historical benchmark output, tabular projection"
+evidence/tables/log-measurements.csv,350,b577fc550b6c565f8a11a134cd4ab90366c3f0002ff76bf95a8ffe5857bbf34d,Workflow aggregate evidence
+evidence/tables/model-requests.csv,1506,e512e288f6815c52bf83ab447b478f35a24de513af1625c3ea5b7379d44a461a,"Historical benchmark output, tabular projection"
+evidence/tables/Multi-file-results.csv,1479,a6eb7714787434519e467fd9d774f62fa8158b2d65b090815f81c98dd9743c1c,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round51.csv,2488,98d5d66c4cf3136242e366e71ba65e46967d67bc48a7b253dc2e4610312be84b,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round52.csv,6321,42c73633d2e5bc9214221aca3484f79be6972a277e3778c7f6c615258c293636,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round53-memory.csv,4040,65613097d179976a300d476a42b52df9d245d7b67b849051ff24651f490c185a,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round53.csv,3926,90c2fce84b2ea01bb26af8b71cf24958255670333041b3f31c7dbd2ca4e3a523,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round54-quality.csv,2329,79bd48a869e48d52f7311cf560f79e79253c3f417789741d011a2896cdf873b4,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round54-summary.csv,947,9ac704f0a795c4f7942f94ad300898b6b717669dcdd5e7797b6f89331a20e82c,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-round54-turns.csv,5053,9f5e9da55d3f5b9932240fd7446c8290247fd7085f398fd9079ff24378fe5311,"Historical benchmark output, tabular projection"
+evidence/tables/OpenCode-routing.csv,1369,041794d8244a997518b1ef57555b2f514a56d5fd4ed1f0480b9d8a8dcfc4a303,"Historical benchmark output, tabular projection"
+evidence/tables/Persistent-summary.csv,3029,74056334361935084af864468affd220926e13cb7d82b8ae146e7f20d90bf3fb,"Historical benchmark output, tabular projection"
+evidence/tables/Persistent-turns.csv,47676,f67a8677c3e3be45c817e47465440cd216d92254599932e2481347157122a04b,"Historical benchmark output, tabular projection"
+evidence/tables/Profile-comparison.csv,824,8d0486b9716c1a8755d55e8666ff87025cd7b65c1164cf20e93e86e26761753d,"Historical benchmark output, tabular projection"
+evidence/tables/Qwen4-comparison.csv,7007,165da356d3c6c620c14a6df3302f949bbd687facb0fe00d7d913c83e196d8ed6,"Historical benchmark output, tabular projection"
+evidence/tables/Qwen4-efforts.csv,3699,2ff0132616f271e482271fd3cbe0c8f604625d2c427338c290b382da6267d6e7,"Historical benchmark output, tabular projection"
+evidence/tables/Qwen4-format.csv,3569,18615f3d3ea8b7d71c6b17a8c23d240095b7ba8079cb81bf8ae960a118a381f4,"Historical benchmark output, tabular projection"
+evidence/tables/Qwen4-low-high.csv,2487,fa88134e41183e41a819c86294422abffd55940c2f1750f3a0d9498850e1e4ea,"Historical benchmark output, tabular projection"
+evidence/tables/Qwen4-reasoning.csv,16348,d415aa3c1017a9b518d5043dcf469ab513fdc2fb26c09408b74927eaa25a8bb4,"Historical benchmark output, tabular projection"
+evidence/tables/Read-final-storage.csv,191,be51178ab89fa13be2c0a0895d97f4c618605be2bb78a96f67845211d4535cbe,"Historical benchmark output, tabular projection"
+evidence/tables/Read-final.csv,1191,bc65a20f506fc356124f52c14e70eca9267544f603a7777c7a15cd8da7dd1301,"Historical benchmark output, tabular projection"
+evidence/tables/Read-routing.csv,6671,c59b748ae28f253aff6fec3562af4a1d5d2912a7785498e2064d36a032f134e5,"Historical benchmark output, tabular projection"
+evidence/tables/Read-test-storage.csv,827,62ffcb11d4906a54057a525842df933078034ef1028fbd07b8a936f07286e7e9,"Historical benchmark output, tabular projection"
+evidence/tables/Recall-summary.csv,413,5cb6ceb12df147f0c2c62e2f16d26f3eafe71f0da3631ea3b8894d140830b116,Workflow aggregate evidence
+evidence/tables/Recall-usage.csv,2582,b7c9b056cb48204d19014cedb547ffa3305961ec52ae444b7d9b4389b4afa18c,Workflow technical recall accounting
+evidence/tables/Retry-guard.csv,486,b3a8856ac05bf02f9d1986fb9688b1f34b2f68f2b94cfcff3210c1aef939dfeb,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-commands.csv,310,53ffe6e4c228089221db20947092eeb87af3402ef7d7e4e1f2a0a05df7f591ae,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-runs.csv,838,4c2f6e4ca2254e75005a381280a070a80f8721b10324ade13ec960f32eca958e,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-scores.csv,9429,68f858a0a0112c7cf8aca0b886beabaada6eba8aeb3c58fcfe7b28b80b9dfe04,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-storage.csv,905,071fb7ad7c5b8f49a42e5852f3207581838b66302eb6ae3a892817082136d96e,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-summary.csv,657,b686f9f594125243daf9fe8a034c6a41bfc2043050870ddce65515a6006a19e9,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-tokens.csv,648,e8b338b9d4cace3081e69329589b633667c2d27e8b20349ca4a3e66d53701afb,"Historical benchmark output, tabular projection"
+evidence/tables/Round44-turns.csv,9429,68f858a0a0112c7cf8aca0b886beabaada6eba8aeb3c58fcfe7b28b80b9dfe04,"Historical benchmark output, tabular projection"
+evidence/tables/Server-tokens.csv,1565,0bdf7d66c648c55b978db51055b71320eac05535380c0230941191fefe78545a,"Historical benchmark output, tabular projection"
+evidence/tables/Subagent-results.csv,568,873d1d4259d156363fcf5acb9dc44b646b8b7414b103fb93f1b84fa74c2e4c80,"Historical benchmark output, tabular projection"
+evidence/tables/Test-storage.csv,1328,403fb82128d866228318743b9e4103d0b6ab65e039499bc1d3108b8038405587,"Historical benchmark output, tabular projection"
+evidence/tool-comparison.csv,10586,7047c0371dc2cdd68b250d6566d255fd440ab651344ee1d730463cd142e8cfeb,Local measurement report or projected comparison evidence
+launcher/before-ram-guard.py,5117,9234ef9a8ddc86ef4a4147c1fa537e7d224b7034ef92ef245dd2bae1a2384d62,"Guarded Windows launcher source, model directory parameterized"
+launcher/before-vision.py,6384,fe1d1a307cbaa4972536fa29d3464999e43347715aa1ab0843ebfbb7e32d6541,"Guarded Windows launcher source, model directory parameterized"
+launcher/early.py,3765,9cfc5614d3ab926f76855fe39dccbb6622b4fb7b5134e9741e5c571d394d17a7,"Guarded Windows launcher source, model directory parameterized"
+launcher/LocalQwen.py,6851,632552dcb1fbb1d8e6a04cd0ff689df08e0fffb7ccae90c4ed1d89f0a72bb3ab,"Guarded Windows launcher source, model directory parameterized"
+LICENSE,1065,56fb99f0a31adf8d2fe873d820594e2a5e14fb808667112998ce4916bc358542,Project distribution
+plugins/00-availability.js,2048,caedacf164127a4e42652c3afbf819b19eb08b37ed2f4dbd5ed962e14943c6e2,"Installed plugin, subject to Round 55 hash check"
+plugins/adaptive-effort.js,4042,78655f321daf4b4dc07d0e15eef861815eec6ca2cd44119fa92df6625c66975a,"Installed plugin, subject to Round 55 hash check"
+plugins/retry-guard.js,3251,eb49f66557ede638d65a5838694957e3c62831562d887c80d36df3331622e439,"Installed plugin, subject to Round 55 hash check"
+plugins/zy-focus.js,2412,f7db0390d33b62813296bb57c58f9c8b2d4df876da86fa47a2b75971c9a55105,"Installed plugin, subject to Round 55 hash check"
+plugins/zz-terminal-filter.js,3993,f28e0152684b20c0cd40018aa7134fdb95ca9c278775fcaacd52d6be667e94ef,"Installed plugin, subject to Round 55 hash check"
+README.md,5310,105bbaf8fff035bc97dca2e8cbba34cd3bf37ab9a13f412f29a2947e44eb3a4c,Portable project overview and quickstart
+tools/checkpoint.py,2376,c3988c0614a3797b6275f36e9a1e350c5d046172fc142e6bda53a7807617de62,Workflow archival tool source
+tools/cmdbrief.py,4356,9153f709c008a6ec475a217d1254cdacf0b047364dde963eedd8ca369b701d94,"Workflow tool or test, prior release counterpart"
+tools/flatcfg.py,2874,b68c1bc794acf6aadf1a885c9d94640dc025a2a5ba4b783cc872fc99c8af51e4,"Workflow tool or test, prior release counterpart"
+tools/flatcfg_mcp.py,2907,333891c43e104e1ed1d8746158066b9b81839911b8a93ecd3fc41cbc8bc0e254,Workflow tool
+tools/logscan.py,4717,37681104fceec58c9bab2c7e9c129ef4e799f13c3ebe03ec83ed175fbcfa2a50,"Workflow tool or test, prior release counterpart"
+tools/measure_logs.py,1824,ca95f470b8d3b1fafddffa6ec4a9c8fc80ade7a7d29597a25beaa4aad8051734,Workflow tool
+tools/ocstorage.py,2840,32fdccb0c93cd1b8bda69414b71a7ac9257fcb5cec0fa43acb06cb5e4a95aa81,Workflow tool
+tools/psbrief.ps1,1711,3358633788844d65276825d32ebc9799a28b9277f3ba6c0b70cc7f5fa89bc2b6,"Workflow tool or test, prior release counterpart"
+tools/recall.py,5916,1fccbd28c480e90cdd02d393b7544a8910fefd5abcd019a6ae53d2305415674e,Workflow archival tool source
+tools/test_workflow.py,3285,228329a872d983ade1187e6f2a25ef0adc8d3fff433460cab4dcc7f665159ab7,"Workflow tool or test, prior release counterpart"
+tools/track.py,4065,0bbb092554f87991eca8448c5b335e81510efa90e10e6ea372dcc93b9b002ecc,"Workflow tool or test, prior release counterpart"

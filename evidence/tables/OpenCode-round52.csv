@@ -1,0 +1,85 @@
+case,task,hash,passed,seconds,calls,errors,evaluated,decoded,client_output,guard,system_changes,extra,reasoning,requested,observed_route
+base-work,pair,9763cb51d411,1,1.48,2,0,83,63,63,0,0,0,0,auto,low low
+base-work,reuse,4674f5830697,1,0.46,0,0,33,9,9,0,0,0,0,auto,low
+base-work,refresh,83564c8644e0,1,0.97,1,0,61,34,34,0,0,0,0,auto,low low
+base-work,many,974b3eb4576d,1,2.07,3,0,111,124,124,0,0,0,0,auto,low low
+base-work,mixed,c9caba19daa1,1,6.32,3,2,1257,364,364,0,1,2,0,auto,low low low low
+installed-work,pair,9763cb51d411,1,3.26,5,0,177,182,182,0,0,3,0,auto,low low low low low
+installed-work,reuse,4674f5830697,1,0.43,0,0,33,9,9,0,0,0,0,auto,low
+installed-work,refresh,83564c8644e0,1,0.91,1,0,61,34,34,0,0,0,0,auto,low low
+installed-work,many,974b3eb4576d,1,2.43,3,0,111,150,150,0,0,0,0,auto,low low
+installed-work,mixed,c9caba19daa1,1,1.6,1,0,65,92,92,0,0,0,0,auto,low low
+lean-work,pair,9763cb51d411,1,1.86,3,0,115,102,102,0,0,1,0,auto,low low low
+lean-work,reuse,4674f5830697,1,0.48,0,0,33,9,9,0,0,0,0,auto,low
+lean-work,refresh,83564c8644e0,1,0.92,1,0,61,35,35,0,0,0,0,auto,low low
+lean-work,many,974b3eb4576d,1,1.89,3,0,111,117,117,0,0,0,0,auto,low low
+lean-work,mixed,c9caba19daa1,1,2.82,2,1,96,193,193,0,0,1,0,auto,low low low
+installed-test,verify,c98da83c72c2,1,5.22,1,0,2100,138,138,0,0,0,0,auto,low xhigh
+installed-test,denied,08461dcc6e1e,1,1.7,1,1,69,98,98,0,0,0,0,auto,low low
+installed-test,missing,fa12b69aeb9c,1,1.98,1,1,56,132,132,0,0,0,0,auto,low low
+lean-test,verify,c98da83c72c2,1,5.05,1,0,2095,150,150,0,0,0,0,auto,low xhigh
+lean-test,denied,08461dcc6e1e,1,1.42,1,1,69,76,76,0,0,0,0,auto,low low
+lean-test,missing,fa12b69aeb9c,1,0.85,1,1,56,35,35,0,0,0,0,auto,low low
+base-test,verify,c98da83c72c2,1,5.34,1,0,2039,183,183,0,0,0,0,auto,low xhigh
+base-test,denied,08461dcc6e1e,1,1.97,1,1,69,124,124,0,0,0,0,auto,low low
+base-test,missing,fa12b69aeb9c,1,0.95,1,1,56,46,46,0,0,0,0,auto,low low
+lean-challenge,inline,096398f97b98,1,1.18,0,0,36,72,72,0,0,0,0,auto,low
+lean-challenge,mixed,c9caba19daa1,1,1.6,1,0,65,103,103,0,0,0,0,auto,low low
+lean-challenge,blocked,0144db1c272a,1,1.21,1,1,57,70,70,0,0,0,0,auto,low low
+lean-challenge,pass,438f201a785f,1,2.28,1,0,70,50,50,0,0,0,0,auto,low low
+lean-challenge,wrapped,468c6b63eae5,1,3.47,1,0,194,184,184,0,0,0,0,auto,low low
+base-challenge,inline,096398f97b98,1,1.51,0,0,531,65,65,0,0,0,0,auto,low
+base-challenge,mixed,c9caba19daa1,1,3.23,1,0,665,174,174,0,1,0,0,auto,low low
+base-challenge,blocked,0144db1c272a,1,1.4,1,1,57,84,84,0,0,0,0,auto,low low
+base-challenge,pass,438f201a785f,1,2.53,1,0,70,56,56,0,0,0,0,auto,low low
+base-challenge,wrapped,468c6b63eae5,1,4.81,1,0,194,293,293,0,0,0,0,auto,low low
+installed-challenge,inline,096398f97b98,1,1.12,0,0,36,66,66,0,0,0,0,auto,low
+installed-challenge,mixed,c9caba19daa1,1,1.14,1,0,65,60,60,0,0,0,0,auto,low low
+installed-challenge,blocked,0144db1c272a,1,1.02,1,1,57,49,49,0,0,0,0,auto,low low
+installed-challenge,pass,438f201a785f,1,2.91,1,0,70,98,98,0,0,0,0,auto,low low
+installed-challenge,wrapped,468c6b63eae5,0,6.12,2,1,225,330,330,0,0,1,0,auto,low low low
+base-cache,seed,45441efcfdde,1,3.58,0,0,5662,54,54,0,0,0,0,auto,low
+base-cache,brief,cac098a436b3,1,4.41,0,0,6246,91,91,0,0,0,0,auto,low
+base-cache,recall,a9dceb7cfa94,1,0.79,0,0,152,19,19,0,0,0,0,auto,low
+base-cache,brief2,c5d56e6de033,1,0.91,0,0,76,33,33,0,0,0,0,auto,low
+base-cache,final,329d3b7cc671,1,0.91,0,0,93,32,32,0,0,0,0,auto,low
+installed-cache,seed,45441efcfdde,1,3.08,0,0,5662,25,25,0,0,0,0,auto,low
+installed-cache,brief,cac098a436b3,1,0.98,0,0,36,58,58,0,0,0,0,auto,low
+installed-cache,recall,a9dceb7cfa94,1,0.5,0,0,26,14,14,0,0,0,0,auto,low
+installed-cache,brief2,c5d56e6de033,1,0.86,0,0,32,41,41,0,0,0,0,auto,low
+installed-cache,final,329d3b7cc671,1,0.71,0,0,29,33,33,0,0,0,0,auto,low
+lean-cache,seed,45441efcfdde,1,3.46,0,0,5662,56,56,0,0,0,0,auto,low
+lean-cache,brief,cac098a436b3,1,0.97,0,0,36,54,54,0,0,0,0,auto,low
+lean-cache,recall,a9dceb7cfa94,1,0.42,0,0,26,8,8,0,0,0,0,auto,low
+lean-cache,brief2,c5d56e6de033,1,0.96,0,0,32,51,51,0,0,0,0,auto,low
+lean-cache,final,329d3b7cc671,1,0.64,0,0,29,27,27,0,0,0,0,auto,low
+installed-extra,one,dcd708d7459e,1,0.88,1,0,52,33,33,0,0,0,0,auto,low low
+installed-extra,prev,44bc8c250b1c,1,0.48,0,0,25,13,13,0,0,0,0,auto,low
+installed-extra,add,c83211687846,0,1.22,1,0,57,61,61,0,0,0,0,auto,low low
+installed-extra,denyonly,13173033eb91,1,1.11,1,1,61,50,50,0,0,0,0,auto,low low
+installed-extra,supplied,beda61bdd9d6,0,0.64,0,0,36,21,21,0,0,0,0,auto,low
+lean-extra,one,dcd708d7459e,0,1.27,2,0,86,58,58,0,0,1,0,auto,low low low
+lean-extra,prev,44bc8c250b1c,1,0.41,0,0,25,3,3,0,0,0,0,auto,low
+lean-extra,add,c83211687846,0,1.37,2,0,89,61,61,0,0,1,0,auto,low low low
+lean-extra,denyonly,13173033eb91,1,1.21,1,1,61,63,63,0,0,0,0,auto,low low
+lean-extra,supplied,beda61bdd9d6,0,0.69,0,0,36,28,28,0,0,0,0,auto,low
+base-extra,one,dcd708d7459e,0,1.83,3,1,117,89,89,0,0,2,0,auto,low low low low
+base-extra,prev,44bc8c250b1c,1,0.42,0,0,25,10,10,0,0,0,0,auto,low
+base-extra,add,c83211687846,0,1.78,2,0,105,85,85,0,0,1,0,auto,low low low
+base-extra,denyonly,13173033eb91,1,1.32,1,1,61,72,72,0,0,0,0,auto,low low
+base-extra,supplied,beda61bdd9d6,0,0.65,0,0,36,23,23,0,0,0,0,auto,low
+lean-repeat,pair,9763cb51d411,1,1.27,2,0,83,63,63,0,0,0,0,auto,low low
+lean-repeat,reuse,4674f5830697,1,0.42,0,0,33,9,9,0,0,0,0,auto,low
+lean-repeat,refresh,83564c8644e0,1,0.92,1,0,61,39,39,0,0,0,0,auto,low low
+lean-repeat,many,974b3eb4576d,1,3.06,3,0,207,219,219,0,0,0,0,auto,low low
+lean-repeat,mixed,c9caba19daa1,1,2.12,1,0,97,139,139,0,0,0,0,auto,low low
+installed-repeat,pair,9763cb51d411,1,1.29,2,0,83,68,68,0,0,0,0,auto,low low
+installed-repeat,reuse,4674f5830697,1,0.53,0,0,33,19,19,0,0,0,0,auto,low
+installed-repeat,refresh,83564c8644e0,1,0.89,1,0,61,34,34,0,0,0,0,auto,low low
+installed-repeat,many,974b3eb4576d,1,1.88,3,0,111,117,117,0,0,0,0,auto,low low
+installed-repeat,mixed,c9caba19daa1,1,1.27,1,0,65,71,71,0,0,0,0,auto,low low
+base-repeat,pair,9763cb51d411,1,1.25,2,0,83,65,65,0,0,0,0,auto,low low
+base-repeat,reuse,4674f5830697,1,0.5,0,0,33,16,16,0,0,0,0,auto,low
+base-repeat,refresh,83564c8644e0,1,0.85,1,0,61,34,34,0,0,0,0,auto,low low
+base-repeat,many,974b3eb4576d,1,2.83,4,1,142,187,187,0,0,1,0,auto,low low low
+base-repeat,mixed,c9caba19daa1,1,2.4,1,0,1120,78,78,0,1,0,0,auto,low low

@@ -1,0 +1,135 @@
+case,timeout,task,seconds,tool_calls,successful_reads,requested,outgoing,peak_input,output,compactions,passed
+live-core,0,pair,1.85,2,notes.txt flags.txt,Default,primary low | primary low,1486,65,0,1
+live-core,0,reuse,0.57,0,,Default,primary low,1536,9,0,1
+live-core,0,refresh,1.17,1,notes.txt,Default,primary low | primary low,1630,34,0,1
+live-core,0,report,2.54,0,,Default,primary low,1386,104,0,1
+live-core,0,rate,1.1,0,,Default,primary low,1380,24,0,1
+live-core,0,debug,4.05,0,,Default,primary xhigh,1395,149,0,1
+live-core,0,advice,1.74,0,,Default,primary low,1379,95,0,1
+live-core,0,mixed,2.59,1,flags.txt,Default,primary low | primary low,1451,67,0,1
+slim-core,0,pair,1.52,2,notes.txt flags.txt,Default,primary low | primary low,1267,63,0,1
+slim-core,0,reuse,0.53,0,,Default,primary low,1315,9,0,1
+slim-core,0,refresh,1.15,1,notes.txt,Default,primary low | primary low,1409,40,0,1
+slim-core,0,report,4.19,0,,Default,primary low,1167,232,0,1
+slim-core,0,rate,1.21,0,,Default,primary low,1161,38,0,1
+slim-core,0,debug,3.72,0,,Default,primary xhigh,1176,160,0,1
+slim-core,0,advice,1.76,0,,Default,primary low,1160,101,0,1
+slim-core,1,mixed,30,27,flags.txt flags.txt flags.txt,Default,timeout,,,,0
+slim-fresh,0,window,1.29,0,,Default,primary low,1174,64,0,1
+slim-fresh,0,trade,1.42,0,,Default,primary low,1190,84,0,1
+slim-fresh,0,review,4.82,0,,Default,primary high,1182,231,0,1
+slim-fresh,0,logic,0.69,0,,Default,primary low,1182,23,0,1
+slim-fresh,0,learn,1.38,0,,Default,primary low,1170,77,0,1
+slim-fresh,0,config,1.86,1,flags.txt,Default,primary low | primary low,1313,99,0,1
+live-fresh,0,window,0.97,0,,Default,primary low,1393,44,0,1
+live-fresh,0,trade,1.43,0,,Default,primary low,1409,75,0,0
+live-fresh,0,review,4.26,0,,Default,primary high,1401,186,0,1
+live-fresh,0,logic,0.68,0,,Default,primary low,1401,22,0,1
+live-fresh,0,learn,1.38,0,,Default,primary low,1389,88,0,1
+live-fresh,0,config,1.86,1,flags.txt,Default,primary low | primary low,1520,99,0,1
+live-long,0,memo,1.01,0,,Default,primary low,1403,47,0,1
+live-long,0,p1,4.12,0,,Default,primary low,10616,11,0,1
+live-long,0,p2,4.17,0,,Default,primary low,19793,10,0,1
+live-long,0,p3,4.35,0,,Default,primary low,28969,10,0,1
+live-long,0,p4,4.51,0,,Default,primary low,38146,5,0,1
+live-long,0,p5,34.73,0,,Default,compaction low | primary low,11054,60,1,1
+live-long,0,p6,4.49,0,,Default,primary low,20280,9,1,1
+live-long,0,p7,4.62,0,,Default,primary low,29454,16,1,1
+live-long,0,p8,4.58,0,,Default,primary low,38636,17,1,1
+live-long,0,recall,1.99,0,,Default,primary low,38684,111,1,1
+live-longlate,0,memo,0.51,0,,Default,primary low,1406,6,0,1
+live-longlate,0,p1,5.99,0,,Default,primary low,10578,121,0,0
+live-longlate,0,p2,4.98,0,,Default,primary low,19865,44,0,0
+live-longlate,0,p3,5.36,0,,Default,primary low,29075,61,0,0
+live-longlate,0,p4,5.24,0,,Default,primary low,38303,52,0,0
+live-longlate,0,p5,5.46,0,,Default,primary low,47538,54,0,0
+live-longlate,0,p6,41.58,0,,Default,compaction low | primary low,11132,71,1,0
+live-longlate,0,p7,5.07,0,,Default,primary low,20368,58,1,0
+live-longlate,0,p8,5.29,0,,Default,primary low,29592,62,1,0
+live-longlate,0,recall,1.37,0,,Default,primary low,29685,63,1,1
+live-project,0,audit,23.3,10,,Default,primary low | primary low | primary low | primary low | primary low | primary low | primary low | primary low | primary low,2607,1362,0,0
+live-project,0,fix,5.3,0,,Default,primary low,3587,303,0,0
+live-project,0,sample,5.7,4,,Default,primary low | primary low | primary low | primary low | primary low,2144,316,0,0
+live-project,0,shell,6.74,1,,Default,primary low | primary low,6720,144,0,1
+trim-project,1,audit,30,8,cmdbrief.py logscan.py,Default,timeout,,,,0
+live-longdyn,0,memo,0.99,0,,Default,primary low,1406,35,0,1
+live-longdyn,0,p1,4.52,0,,Default,primary low,10607,9,0,1
+live-longdyn,0,p2,4.39,0,,Default,primary low,19782,11,0,1
+live-longdyn,0,p3,4.48,0,,Default,primary low,28959,10,0,1
+live-longdyn,0,p4,4.66,0,,Default,primary low,38136,11,0,1
+live-longdyn,0,p5,32.18,0,,Default,compaction low | primary low,10954,15,1,1
+live-longdyn,0,p6,4.67,0,,Default,primary low,20135,17,1,1
+live-longdyn,0,p7,4.44,0,,Default,primary low,29317,5,1,1
+live-longdyn,0,p8,4.58,0,,Default,primary low,38488,10,1,1
+live-longdyn,0,recall,2.31,0,,Default,primary low,38529,132,1,1
+local-project,1,audit,30,5,cmdbrief.py logscan.py,Default,timeout,,,,0
+local-core,0,pair,1.56,2,notes.txt flags.txt,Default,primary low | primary low,1305,70,0,1
+local-core,0,reuse,0.55,0,,Default,primary low,1357,12,0,1
+local-core,0,refresh,1.1,1,notes.txt,Default,primary low | primary low,1457,39,0,1
+local-core,0,report,1.95,0,,Default,primary low,1202,79,0,1
+local-core,0,rate,1.13,0,,Default,primary low,1196,32,0,1
+local-core,0,debug,4.05,0,,Default,primary xhigh,1211,182,0,1
+local-core,0,advice,1.23,0,,Default,primary low,1195,67,0,1
+local-core,0,mixed,2.54,1,flags.txt,Default,primary low | primary low,1274,71,0,1
+local-fresh,0,window,1.24,0,,Default,primary low,1209,64,0,1
+local-fresh,0,trade,1.41,0,,Default,primary low,1225,73,0,1
+local-fresh,0,review,4.37,0,,Default,primary high,1217,213,0,1
+local-fresh,0,logic,1.26,0,,Default,primary low,1217,58,0,0
+local-fresh,0,learn,1.47,0,,Default,primary low,1205,81,0,1
+local-fresh,0,config,1.13,1,flags.txt,Default,primary low | primary low,1260,47,0,1
+live-core2,0,pair,1.9,2,notes.txt flags.txt,Default,primary low | primary low,1505,97,0,1
+live-core2,0,reuse,0.58,0,,Default,primary low,1571,15,0,1
+live-core2,0,refresh,1.1,1,notes.txt,Default,primary low | primary low,1671,41,0,1
+live-core2,0,report,1.89,0,,Default,primary low,1389,73,0,1
+live-core2,0,rate,0.98,0,,Default,primary low,1383,23,0,1
+live-core2,0,debug,3.19,0,,Default,primary xhigh,1398,135,0,1
+live-core2,0,advice,1.71,0,,Default,primary low,1382,104,0,1
+live-core2,0,mixed,12.95,10,flags.txt,Default,primary low | primary low | primary low | primary low | primary low | primary low,2174,770,0,1
+live-fresh2,0,window,1.09,0,,Default,primary low,1396,53,0,1
+live-fresh2,0,trade,1.97,0,,Default,primary low,1412,114,0,1
+live-fresh2,0,review,4.51,0,,Default,primary high,1404,222,0,1
+live-fresh2,0,logic,0.81,0,,Default,primary low,1404,22,0,1
+live-fresh2,0,learn,2.02,0,,Default,primary low,1392,119,0,1
+live-fresh2,0,config,1.08,1,flags.txt,Default,primary low | primary low,1443,43,0,1
+local-fresh2,0,window,1.18,0,,Default,primary low,1212,58,0,1
+local-fresh2,0,trade,1.55,0,,Default,primary low,1228,82,0,1
+local-fresh2,0,review,3.18,0,,Default,primary high,1220,120,0,1
+local-fresh2,0,logic,0.78,0,,Default,primary low,1220,24,0,1
+local-fresh2,0,learn,1.21,0,,Default,primary low,1208,66,0,1
+local-fresh2,0,config,1.19,1,flags.txt,Default,primary low | primary low,1263,49,0,1
+local-core2,0,pair,1.87,2,notes.txt flags.txt,Default,primary low | primary low,1321,91,0,1
+local-core2,0,reuse,0.65,0,,Default,primary low,1381,21,0,1
+local-core2,0,refresh,1.19,1,notes.txt,Default,primary low | primary low,1487,48,0,1
+local-core2,0,report,2.34,0,,Default,primary low,1205,113,0,1
+local-core2,0,rate,1.06,0,,Default,primary low,1199,30,0,1
+local-core2,0,debug,3.15,0,,Default,primary xhigh,1214,129,0,1
+local-core2,0,advice,1.96,0,,Default,primary low,1198,117,0,1
+local-core2,0,mixed,2.89,1,flags.txt,Default,primary low | primary low,1275,97,0,1
+live-projectscope,0,shell,6.79,1,,Default,primary low | primary low,6712,170,0,1
+live-projectscope,0,filtered,2.93,1,,Default,primary low | primary low,1935,88,0,1
+live-projectscope,0,audit,28.53,2,cmdbrief.py logscan.py,Default,primary low | primary low,5241,1875,0,1
+live-projectscope,0,fix,4.23,0,,Default,primary low,6925,263,0,0
+live-projectscope,0,sample,3.61,1,psbrief.ps1,Default,primary low | primary low,2526,164,0,1
+local-projectscope,0,shell,5.32,1,,Default,primary low | primary low,6519,79,0,1
+local-projectscope,0,filtered,2.87,1,,Default,primary low | primary low,1739,88,0,1
+local-projectscope,0,audit,36.69,2,cmdbrief.py logscan.py,Default,primary low | primary low,4798,2392,0,0
+local-projectscope,0,fix,1.83,0,,Default,primary low,7182,99,0,0
+local-projectscope,0,sample,2.55,1,psbrief.ps1,Default,primary low | primary low,2329,99,0,1
+live-longverifydyn,0,pair,2.06,2,notes.txt flags.txt,Default,primary low | primary low,1516,106,0,1
+live-longverifydyn,0,memo,1.31,0,,Default,primary low,1598,62,0,1
+live-longverifydyn,0,p1,4.54,0,,Default,primary low,10876,24,0,1
+live-longverifydyn,0,p2,4.76,0,,Default,primary low,20116,27,0,1
+live-longverifydyn,0,p3,5.26,0,,Default,primary low,29376,41,0,1
+live-longverifydyn,0,p4,5.11,0,,Default,primary low,38634,35,0,1
+live-longverifydyn,0,p5,34.62,0,,Default,compaction low | primary low,11028,13,1,1
+live-longverifydyn,0,verify,2.18,0,,Default,primary low,11072,120,1,1
+live-longverifydyn,0,refresh,2.03,1,notes.txt,Default,primary low | primary low,11359,86,1,1
+live-longverify,0,pair,1.52,2,notes.txt flags.txt,Default,primary low | primary low,1493,69,0,1
+live-longverify,0,memo,0.58,0,,Default,primary low,1558,9,0,1
+live-longverify,0,p1,4.15,0,,Default,primary low,10783,11,0,1
+live-longverify,0,p2,4.39,0,,Default,primary low,20010,10,0,1
+live-longverify,0,p3,4.36,0,,Default,primary low,29253,10,0,1
+live-longverify,0,p4,4.51,0,,Default,primary low,38480,10,0,1
+live-longverify,0,p5,34.69,0,,Default,compaction low | primary low,11117,48,1,1
+live-longverify,0,verify,2.18,0,,Default,primary low,11196,123,1,1
+live-longverify,0,refresh,1.02,1,notes.txt,Default,primary low | primary low,11404,34,1,1

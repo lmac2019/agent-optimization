@@ -1,0 +1,71 @@
+setting,requested_effort,task,seconds,requests,calls,exit,peak,compactions,client_io,db_bytes,profile_bytes,grade
+default,default (auto),scan,18.51,primary low | primary low,read,None,1201,0,2875,1017456,1037929,pass (region)
+default,default (auto),research,2.63,primary high,,,1078,0,1152,1351176,1376295,fail (expected B)
+default,default (auto),debug,6.75,primary xhigh,,,1077,0,2044,1684896,1714658,pass (None check)
+default,default (auto),check,10.87,primary low | primary low | primary low | primary xhigh | primary low,read | read | shell | read,None | None | 1 | None,1744,0,10109,2521256,6151081,pass (detected failure)
+default,default (auto),reset,1.07,primary low,,,1992,0,1177,2801416,6431508,pass (21)
+default,default (auto),memo,1.58,primary low,,,404,0,1151,3135136,6769724,pass
+default,default (auto),cp1,4.92,primary low,,,9690,0,1182,3444136,7083394,pass
+default,default (auto),cp2,4.68,primary low,,,18973,0,1182,3736656,7380584,pass
+default,default (auto),cp3,5.23,primary low | compaction low,,,28250,0,1183,4041536,7690134,pass
+default,default (auto),cp4,5.1,primary low | compaction low,,,37530,0,1184,4718240,8371508,pass
+default,default (auto),cp5,8.96,primary low | compaction low,,,46813,0,1185,4718240,8376178,pass
+default,default (auto),cp6,11.78,primary low | compaction low,,,56096,0,1184,4718240,8380848,pass
+default,default (auto),cp7,29.82,compaction low | primary low,,,56372,1,1183,4718240,8385518,pass
+default,default (auto),cp8,10.82,compaction low | primary low,,,10050,2,1182,4718240,8390188,pass
+default,default (auto),recall,1.97,primary low,,,10106,2,1355,4718240,8394858,pass
+40%,default (auto),warm,3.79,primary low,,,1048,0,1152,881496,901943,pass
+40%,default (auto),memo,1.49,primary low,,,404,0,1151,1215216,1240162,pass
+40%,default (auto),cp1,5.23,primary low,,,9693,0,1182,1520096,1549849,pass
+40%,default (auto),cp2,5.22,primary low,,,19021,0,1183,1833216,1867776,pass
+40%,default (auto),cp3,5.39,primary low | compaction low,,,28352,0,1184,2150456,2189823,pass
+40%,default (auto),cp4,9.36,primary low | compaction low,,,37683,0,1185,2455336,2499510,pass
+40%,default (auto),cp5,24.56,compaction low | primary low,,,10189,1,1182,2830256,2879070,pass
+40%,default (auto),cp6,4.59,primary low,,,19484,1,1184,3135136,3188590,pass
+40%,default (auto),cp7,4.75,primary low | compaction low,,,28787,1,1184,3456496,3514590,pass
+40%,default (auto),cp8,4.94,primary low | compaction low,,,38070,1,1184,3773736,3836470,pass
+40%,default (auto),recall,6.38,primary low | compaction low,,,38118,1,1334,4053896,4121437,pass
+40% on demand,default (auto),warm,3.14,primary low,,,1048,0,1152,881496,901969,pass
+40% on demand,default (auto),memo,1.89,primary low,,,404,0,1151,1215216,1240239,pass
+40% on demand,default (auto),cp1,5.13,primary low,,,9700,0,1182,1520096,1549789,pass
+40% on demand,default (auto),cp2,4.7,primary low,,,18983,0,1183,1833216,1867579,pass
+40% on demand,default (auto),cp3,4.68,primary low,,,28266,0,1184,2150456,2189489,pass
+40% on demand,default (auto),cp4,4.73,primary low,,,37548,0,1184,2455336,2499039,pass
+40% on demand,default (auto),cp5,16.84,compaction low | primary low,,,10179,1,1182,2830256,2878629,pass
+40% on demand,default (auto),cp6,4.58,primary low,,,19462,1,1184,3135136,3188179,pass
+40% on demand,default (auto),cp7,4.69,primary low,,,28765,1,1184,3444136,3501849,pass
+40% on demand,default (auto),cp8,4.66,primary low,,,38048,1,1184,3761376,3823759,pass
+40% on demand,default (auto),recall,2.3,primary low,,,38095,1,1321,4062136,4129356,pass
+repeat 40% on demand,default (auto),warm,3.23,primary low,,,1051,0,1152,881496,902219,pass
+repeat 40% on demand,default (auto),memo,2.49,primary low,,,407,0,1151,1215216,1240562,pass
+repeat 40% on demand,default (auto),cp1,5.17,primary low,,,9761,0,1182,1520096,1550185,pass
+repeat 40% on demand,default (auto),cp2,4.61,primary low,,,19046,0,1182,1808496,1843328,pass
+repeat 40% on demand,default (auto),cp3,4.7,primary low,,,28323,0,1183,2125736,2165311,pass
+repeat 40% on demand,default (auto),cp4,4.75,primary low,,,37603,0,1183,2430616,2474934,pass
+repeat 40% on demand,default (auto),cp5,14.43,compaction low | primary low,,,10061,1,1182,2793176,2842237,pass
+repeat 40% on demand,default (auto),cp6,4.65,primary low,,,19351,1,1184,3102176,3155980,pass
+repeat 40% on demand,default (auto),cp7,5.07,primary low,,,28661,1,1184,3419416,3477963,pass
+repeat 40% on demand,default (auto),cp8,4.69,primary low,,,37969,1,1184,3724296,3787586,pass
+repeat 40% on demand,default (auto),recall,2.14,primary low,,,38016,1,1320,4016816,4084849,pass
+repeat default,default (auto),warm,1.61,primary low,,,1051,0,1153,881496,902103,pass
+repeat default,default (auto),memo,1.58,primary low,,,407,0,1151,1215216,1240455,pass
+repeat default,default (auto),cp1,5.07,primary low,,,9705,0,1182,1520096,1550123,pass
+repeat default,default (auto),cp2,4.92,primary low,,,19032,0,1183,1833216,1868031,pass
+repeat default,default (auto),cp3,5.13,primary low | compaction low,,,28339,0,1184,2150456,2190059,pass
+repeat default,default (auto),cp4,5.5,primary low | compaction low,,,37641,0,1184,2455336,2499727,pass
+repeat default,default (auto),cp5,8.93,primary low | compaction low,,,46949,0,1185,2764336,2813515,pass
+repeat default,default (auto),cp6,11.64,primary low | compaction low,,,56239,0,1185,3081576,3135547,pass
+repeat default,default (auto),cp7,28.17,compaction low | primary low,,,56332,1,1183,3452376,3511135,pass
+repeat default,default (auto),cp8,14.51,compaction low | primary low,,,10041,2,1182,3831416,3894963,pass
+repeat default,default (auto),recall,1.96,primary low,,,10097,2,1364,4111576,4179911,pass
+default on demand,default (auto),warm,1.43,primary low,,,1051,0,1153,881496,902137,pass
+default on demand,default (auto),memo,2.69,primary low,,,407,0,1152,1215216,1240538,pass
+default on demand,default (auto),cp1,4.88,primary low,,,9801,0,1182,1520096,1550236,pass
+default on demand,default (auto),cp2,4.54,primary low,,,19120,0,1182,1808496,1843454,pass
+default on demand,default (auto),cp3,4.64,primary low,,,28397,0,1183,2101016,2140792,pass
+default on demand,default (auto),cp4,4.7,primary low,,,37673,0,1183,2405896,2450490,pass
+default on demand,default (auto),cp5,4.66,primary low,,,46954,0,1183,2714896,2764308,pass
+default on demand,default (auto),cp6,4.71,primary low,,,56235,0,1183,3032136,3086366,pass
+default on demand,default (auto),cp7,28.51,compaction low | primary low,,,56368,1,1183,3402936,3461984,pass
+default on demand,default (auto),cp8,14.46,compaction low | primary low,,,10038,2,1182,3769616,3833482,pass
+default on demand,default (auto),recall,2.73,primary low,,,10094,2,1353,4062136,4130987,pass

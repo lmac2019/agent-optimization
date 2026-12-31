@@ -1,0 +1,19 @@
+profile,prompt_count,words,generated,seconds,under_61,marker_checks,flags
+new-a,8,1928,4222,51.08,2,8,
+old-a,8,1693,4038,48.67,1,7,5-content
+old-b,8,1829,3839,46.2,1,7,5-content
+new-b,8,1654,3283,40.18,2,8,
+lean-a,8,636,2034,25.52,4,8,
+lean-b,8,649,1583,20.42,2,8,
+brief-a,8,596,1331,17.68,3,8,
+brief-b,8,633,1755,22.82,2,8,
+brief-held,12,395,1740,23.66,10,10,0-xml 0-content 5-xml 5-content
+new-held,12,1304,3642,45.49,7,8,0-xml 0-content 2-xml 2-content 3-xml 3-content 5-xml 5-content
+lean-held,12,666,2547,32.53,6,10,0-content 5-xml 5-content
+direct-held,12,737,1893,25.16,7,11,0-xml 0-content
+direct-a,8,560,1187,15.98,3,8,
+direct-held2,12,554,1690,22.92,7,11,0-xml 0-content
+direct-b,8,567,1163,15.63,3,8,
+quick-held,12,535,1957,26.19,10,12,
+quick-a,8,534,1443,19.12,3,8,
+quick-held2,12,581,1950,25.94,9,11,10-content

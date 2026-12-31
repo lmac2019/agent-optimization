@@ -1,0 +1,19 @@
+task,seconds,peak,exact,tools,main_prompt_eval,main_eval,helper_prompt_eval,helper_eval,content,combined_generation,parent_lookups
+trace0-direct,25.68,1729,True,grep grep grep,1501,246,0,0,True,246,3
+trace0-child,18.93,3743,True,subagent grep read grep read grep read,2827,937,3128,525,True,1462,6
+audit0-child,9.62,2477,False,subagent,932,449,3891,446,False,895,0
+audit0-direct,6.78,2784,True,grep grep,1891,367,0,0,True,367,2
+config0-direct,4.69,1704,False,grep grep grep grep,825,240,0,0,False,240,4
+config0-child,9.59,2365,False,subagent,744,487,4928,298,True,785,0
+trace1-child,21.29,3734,False,subagent read grep read grep grep read,1427,1279,3216,527,True,1806,6
+trace1-direct,12.05,3838,True,read grep read grep grep read read read read read grep,2463,717,0,0,True,717,11
+audit1-direct,8.65,3009,False,read grep grep,2044,552,0,0,True,552,3
+audit1-child,7.62,2272,False,subagent,816,310,3842,344,False,654,0
+config1-child,13.01,2847,False,read subagent,1026,656,5163,559,False,1215,1
+config1-direct,3.61,1572,True,grep,792,147,0,0,True,147,1
+trace2-direct,7.45,2094,False,read grep read grep grep,1066,399,0,0,True,399,5
+trace2-child,13.08,2724,False,subagent subagent,914,642,2662,509,False,1151,0
+audit2-child,8.38,2341,False,subagent,750,458,3741,228,False,686,0
+audit2-direct,6.36,2777,True,grep grep,1878,336,0,0,True,336,2
+config2-direct,4.65,1697,True,grep grep,862,215,0,0,True,215,2
+config2-child,19.67,3161,True,subagent subagent,938,1115,10084,616,True,1731,0

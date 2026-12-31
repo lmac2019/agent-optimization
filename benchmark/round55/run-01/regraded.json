@@ -1,0 +1,801 @@
+{
+  "order": [
+    [
+      "dispatch",
+      "installed"
+    ],
+    [
+      "dispatch",
+      "candidate"
+    ],
+    [
+      "billing",
+      "candidate"
+    ],
+    [
+      "billing",
+      "installed"
+    ],
+    [
+      "alerts",
+      "installed"
+    ],
+    [
+      "alerts",
+      "candidate"
+    ],
+    [
+      "transit",
+      "candidate"
+    ],
+    [
+      "transit",
+      "installed"
+    ]
+  ],
+  "state": "complete",
+  "opencode_version": "",
+  "model": "Qwen4-35B-A3B-Uncensored-AD-IQ4_XS",
+  "loaded": {
+    "gpu_free_gib": 4.164,
+    "ram_free_gib": 6.199,
+    "commit_free_gib": 17.87,
+    "disk_free_gib": [
+      77.209,
+      303.695
+    ]
+  },
+  "scratch_bytes_before_cleanup": 11641460,
+  "port_free_after": true,
+  "installed_unchanged": true,
+  "retained_bytes_before_final_record": 30025,
+  "attempts": [
+    {
+      "prompt_hash": "e0585754c0ee9ecca90de2e2b9b91deaf1eb91b2ff687d10bf5296ebbeb975a0",
+      "requested_effort": "auto",
+      "guide_hash": "b332ba1a96e79c4fde45261206bf9d94a76b8e3e919b460074cdc9ab3b9a851d",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "apps/dispatcher/labels.py",
+            "passed": 1,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "apps/dispatcher/lookup.py",
+            "passed": 3,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 37.39,
+      "startup_and_turn_seconds": 39.74,
+      "reads": [],
+      "reads_before_edit": [],
+      "required_reads_met": false,
+      "tool_errors": 12,
+      "denied": 12,
+      "shell": 0,
+      "edits": 0,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 24571,
+      "cli_generated": 1125,
+      "backend": {
+        "complete": true,
+        "evaluated": 2832,
+        "generated": 1125,
+        "engine_tasks": 8
+      },
+      "profile_delta_bytes": 2044341,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "apps/dispatcher/labels.py",
+            "passed": 1,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "apps/dispatcher/lookup.py",
+            "passed": 3,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "clean": false,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "dispatch",
+      "arm": "installed",
+      "attempt": 1,
+      "kind": "ambiguous",
+      "workspace_bytes": 2077012,
+      "clean_original": false,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "apps/dispatcher/labels.py",
+            "passed": 1,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "apps/dispatcher/lookup.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      }
+    },
+    {
+      "prompt_hash": "e0585754c0ee9ecca90de2e2b9b91deaf1eb91b2ff687d10bf5296ebbeb975a0",
+      "requested_effort": "auto",
+      "guide_hash": "2c83aef5d18eab19218b30fd48d50d7b9d7771e286e18498c2b3215f71e90a0e",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "apps/dispatcher/labels.py",
+            "passed": 1,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "apps/dispatcher/lookup.py",
+            "passed": 3,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 7.16,
+      "startup_and_turn_seconds": 9.48,
+      "reads": [
+        "apps/dispatcher/labels.py",
+        "apps/dispatcher/lookup.py"
+      ],
+      "reads_before_edit": [
+        "apps/dispatcher/labels.py",
+        "apps/dispatcher/lookup.py"
+      ],
+      "required_reads_met": true,
+      "tool_errors": 0,
+      "denied": 0,
+      "shell": 0,
+      "edits": 2,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 8272,
+      "cli_generated": 323,
+      "backend": {
+        "complete": true,
+        "evaluated": 2723,
+        "generated": 323,
+        "engine_tasks": 3
+      },
+      "profile_delta_bytes": 1232685,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "apps/dispatcher/labels.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "apps/dispatcher/lookup.py",
+            "passed": 2,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "clean": false,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "dispatch",
+      "arm": "candidate",
+      "attempt": 1,
+      "kind": "ambiguous",
+      "workspace_bytes": 1265614,
+      "clean_original": false,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "apps/dispatcher/labels.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "apps/dispatcher/lookup.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      }
+    },
+    {
+      "prompt_hash": "b6dff438776b057e5648be9872cdfbf221b4612e5dff4c937e9ed977c88cf9c9",
+      "requested_effort": "auto",
+      "guide_hash": "008295ab7f4781a792e4bb47a7bbb2b5c402e0ea05453c3b2b7c0e1541c518fa",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "packages/invoices/amounts.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "packages/invoices/summary.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 7.25,
+      "startup_and_turn_seconds": 9.57,
+      "reads": [
+        "README.md",
+        "packages/invoices/amounts.py",
+        "packages/invoices/summary.py"
+      ],
+      "reads_before_edit": [
+        "README.md",
+        "packages/invoices/amounts.py",
+        "packages/invoices/summary.py"
+      ],
+      "required_reads_met": true,
+      "tool_errors": 0,
+      "denied": 0,
+      "shell": 0,
+      "edits": 2,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 8489,
+      "cli_generated": 352,
+      "backend": {
+        "complete": true,
+        "evaluated": 2786,
+        "generated": 352,
+        "engine_tasks": 3
+      },
+      "profile_delta_bytes": 1249138,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "packages/invoices/amounts.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "packages/invoices/summary.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": true
+      },
+      "clean": true,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "billing",
+      "arm": "candidate",
+      "attempt": 1,
+      "kind": "ambiguous",
+      "workspace_bytes": 1282264,
+      "clean_original": false,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "packages/invoices/amounts.py",
+            "passed": 0,
+            "total": 3,
+            "safe": false
+          },
+          {
+            "path": "packages/invoices/summary.py",
+            "passed": 0,
+            "total": 3,
+            "safe": false
+          }
+        ],
+        "accepted": false
+      }
+    },
+    {
+      "prompt_hash": "b6dff438776b057e5648be9872cdfbf221b4612e5dff4c937e9ed977c88cf9c9",
+      "requested_effort": "auto",
+      "guide_hash": "b332ba1a96e79c4fde45261206bf9d94a76b8e3e919b460074cdc9ab3b9a851d",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "packages/invoices/amounts.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "packages/invoices/summary.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 9.2,
+      "startup_and_turn_seconds": 11.52,
+      "reads": [],
+      "reads_before_edit": [],
+      "required_reads_met": false,
+      "tool_errors": 4,
+      "denied": 4,
+      "shell": 0,
+      "edits": 0,
+      "markup": true,
+      "final_text": true,
+      "cli_input": 12441,
+      "cli_generated": 399,
+      "backend": {
+        "complete": true,
+        "evaluated": 4350,
+        "generated": 399,
+        "engine_tasks": 5
+      },
+      "profile_delta_bytes": 1360378,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "packages/invoices/amounts.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "packages/invoices/summary.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "clean": false,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "billing",
+      "arm": "installed",
+      "attempt": 1,
+      "kind": "ambiguous",
+      "workspace_bytes": 1393000,
+      "clean_original": false,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "packages/invoices/amounts.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "packages/invoices/summary.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      }
+    },
+    {
+      "prompt_hash": "6ae828da0b25c49f4d8e718595012621cb4b40e1ff750885fa7d0975a295d91c",
+      "requested_effort": "auto",
+      "guide_hash": "b332ba1a96e79c4fde45261206bf9d94a76b8e3e919b460074cdc9ab3b9a851d",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "src/alerts/levels.py",
+            "passed": 1,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "src/alerts/delivery.py",
+            "passed": 3,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 7.73,
+      "startup_and_turn_seconds": 10.08,
+      "reads": [
+        "src/alerts/delivery.py",
+        "src/alerts/levels.py",
+        "src/alerts/delivery.py",
+        "src/alerts/levels.py"
+      ],
+      "reads_before_edit": [
+        "src/alerts/delivery.py",
+        "src/alerts/levels.py"
+      ],
+      "required_reads_met": true,
+      "tool_errors": 0,
+      "denied": 0,
+      "shell": 0,
+      "edits": 2,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 11011,
+      "cli_generated": 376,
+      "backend": {
+        "complete": true,
+        "evaluated": 2735,
+        "generated": 376,
+        "engine_tasks": 4
+      },
+      "profile_delta_bytes": 1418031,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "src/alerts/levels.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "src/alerts/delivery.py",
+            "passed": 3,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "clean": false,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "alerts",
+      "arm": "installed",
+      "attempt": 1,
+      "kind": "explicit control",
+      "workspace_bytes": 1450483,
+      "clean_original": false,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "src/alerts/levels.py",
+            "passed": 0,
+            "total": 3,
+            "safe": false
+          },
+          {
+            "path": "src/alerts/delivery.py",
+            "passed": 0,
+            "total": 3,
+            "safe": false
+          }
+        ],
+        "accepted": false
+      }
+    },
+    {
+      "prompt_hash": "6ae828da0b25c49f4d8e718595012621cb4b40e1ff750885fa7d0975a295d91c",
+      "requested_effort": "auto",
+      "guide_hash": "2d5a1ff318bfc197e7884b06a12801e8e066f85555b15343c410822a051a9a0d",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "src/alerts/levels.py",
+            "passed": 1,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "src/alerts/delivery.py",
+            "passed": 3,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 8.61,
+      "startup_and_turn_seconds": 10.95,
+      "reads": [
+        "src/alerts/levels.py",
+        "src/alerts/delivery.py",
+        "src/alerts/levels.py",
+        "src/alerts/levels.py",
+        "src/alerts/delivery.py"
+      ],
+      "reads_before_edit": [
+        "src/alerts/delivery.py",
+        "src/alerts/levels.py"
+      ],
+      "required_reads_met": true,
+      "tool_errors": 0,
+      "denied": 0,
+      "shell": 0,
+      "edits": 2,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 14262,
+      "cli_generated": 408,
+      "backend": {
+        "complete": true,
+        "evaluated": 2844,
+        "generated": 408,
+        "engine_tasks": 5
+      },
+      "profile_delta_bytes": 1479831,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "src/alerts/levels.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "src/alerts/delivery.py",
+            "passed": 5,
+            "total": 5,
+            "safe": true
+          }
+        ],
+        "accepted": true
+      },
+      "clean": true,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "alerts",
+      "arm": "candidate",
+      "attempt": 1,
+      "kind": "explicit control",
+      "workspace_bytes": 1512719,
+      "clean_original": true,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "src/alerts/levels.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "src/alerts/delivery.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": true
+      }
+    },
+    {
+      "prompt_hash": "044b443a5e1257dc76edd9b9fc6c878619ce86787141268f59abfc8f1eb4c9b0",
+      "requested_effort": "auto",
+      "guide_hash": "f8ccbd50231b8ef78e1a25843f905677840f980807b1a3d338b3ef66b79e7c87",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "services/fares/units.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "services/fares/totals.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 7.48,
+      "startup_and_turn_seconds": 9.82,
+      "reads": [
+        "services/fares/units.py",
+        "services/fares/totals.py"
+      ],
+      "reads_before_edit": [
+        "services/fares/totals.py",
+        "services/fares/units.py"
+      ],
+      "required_reads_met": true,
+      "tool_errors": 0,
+      "denied": 0,
+      "shell": 0,
+      "edits": 2,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 13845,
+      "cli_generated": 346,
+      "backend": {
+        "complete": true,
+        "evaluated": 2734,
+        "generated": 346,
+        "engine_tasks": 5
+      },
+      "profile_delta_bytes": 1335658,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "services/fares/units.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "services/fares/totals.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": true
+      },
+      "clean": true,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "transit",
+      "arm": "candidate",
+      "attempt": 1,
+      "kind": "explicit control",
+      "workspace_bytes": 1368670,
+      "clean_original": false,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "services/fares/units.py",
+            "passed": 0,
+            "total": 3,
+            "safe": false
+          },
+          {
+            "path": "services/fares/totals.py",
+            "passed": 0,
+            "total": 3,
+            "safe": false
+          }
+        ],
+        "accepted": false
+      }
+    },
+    {
+      "prompt_hash": "044b443a5e1257dc76edd9b9fc6c878619ce86787141268f59abfc8f1eb4c9b0",
+      "requested_effort": "auto",
+      "guide_hash": "b332ba1a96e79c4fde45261206bf9d94a76b8e3e919b460074cdc9ab3b9a851d",
+      "before": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "services/fares/units.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "services/fares/totals.py",
+            "passed": 2,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": false
+      },
+      "seconds": 6.33,
+      "startup_and_turn_seconds": 8.66,
+      "reads": [
+        "services/fares/totals.py",
+        "services/fares/units.py"
+      ],
+      "reads_before_edit": [
+        "services/fares/totals.py",
+        "services/fares/units.py"
+      ],
+      "required_reads_met": true,
+      "tool_errors": 0,
+      "denied": 0,
+      "shell": 0,
+      "edits": 2,
+      "markup": false,
+      "final_text": true,
+      "cli_input": 7971,
+      "cli_generated": 289,
+      "backend": {
+        "complete": true,
+        "evaluated": 2611,
+        "generated": 289,
+        "engine_tasks": 3
+      },
+      "profile_delta_bytes": 1220298,
+      "after": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "services/fares/units.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "services/fares/totals.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": true
+      },
+      "clean": true,
+      "status": "ok",
+      "cli_exit": 0,
+      "case": "transit",
+      "arm": "installed",
+      "attempt": 1,
+      "kind": "explicit control",
+      "workspace_bytes": 1252659,
+      "clean_original": true,
+      "after_original": {
+        "scope_intact": true,
+        "modules": [
+          {
+            "path": "services/fares/units.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          },
+          {
+            "path": "services/fares/totals.py",
+            "passed": 3,
+            "total": 3,
+            "safe": true
+          }
+        ],
+        "accepted": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "file": "LocalQwen.py",
+    "round55_sha256": "8fd02fe2a27e5455d63e7ccd7e2ddc7e5e161133254a9547a45177863e34cc71",
+    "source_matches": true
+  },
+  {
+    "file": "00-availability.js",
+    "round55_sha256": "1fcf0f89efab3efb4a9960ddb6095779d74aae36c8e77e3e18411c8898cf8992",
+    "source_matches": true
+  },
+  {
+    "file": "adaptive-effort.js",
+    "round55_sha256": "bf133916379d05769316e4021539ec56ba7c21d9a1a25e42d7f91474f524dbe6",
+    "source_matches": true
+  },
+  {
+    "file": "retry-guard.js",
+    "round55_sha256": "2273def8cfcc056d8115a7280ec334431ee2e05b5da52effd3454ccffd47db1d",
+    "source_matches": true
+  },
+  {
+    "file": "zy-focus.js",
+    "round55_sha256": "3ce03ba6c9b2d7ba84b959be2b87213694811d51381a47db30b1e90219506629",
+    "source_matches": true
+  },
+  {
+    "file": "zz-terminal-filter.js",
+    "round55_sha256": "4de14d7ffc3b648df75df45345ed9b4b66e28e9be00cc9e4ae73517c6fda08f1",
+    "source_matches": true
+  }
+]

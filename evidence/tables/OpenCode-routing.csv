@@ -1,0 +1,19 @@
+task,mode,seconds,peak,generated,exact,tools,tool_calls,filter_calls,first_filter
+audit0,direct,20.36,4751,1550,False,read read read read read read read read read read read read read read read read read read read read read read read read read,25,0,False
+audit1,direct,10.44,3507,627,False,read grep grep read read read,6,0,False
+audit2,direct,10.67,3016,661,False,read grep grep,3,0,False
+config0,direct,10.75,5163,602,False,read read read read read,5,0,False
+config1,direct,8.17,5486,309,False,read grep grep grep read read read read,8,0,False
+config2,direct,7.83,5088,376,True,read read read read read,5,0,False
+audit0,native,5.93,3581,211,False,read grep,2,0,False
+audit1,native,3.55,1451,109,False,flatcfg_query,1,1,True
+audit2,native,3.57,1658,146,True,read flatcfg_query,2,1,False
+config0,native,8.31,5243,401,True,read read read read read,5,0,False
+config1,native,3.93,1593,165,True,read flatcfg_query,2,1,False
+config2,native,3.5,1583,134,True,read flatcfg_query,2,1,False
+audit0,guided,3.09,1494,106,True,flatcfg_query,1,1,True
+audit1,guided,4.01,1689,129,True,read flatcfg_query,2,1,False
+audit2,guided,5.59,1846,262,True,read flatcfg_query,2,1,False
+config0,guided,4.03,1625,148,True,read flatcfg_query,2,1,False
+config1,guided,9.57,5413,397,True,read read read read read flatcfg_query,6,1,False
+config2,guided,8.4,1637,319,True,read flatcfg_query,2,1,False

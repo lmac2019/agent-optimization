@@ -1,0 +1,19 @@
+# Comparing terminal filters and context compression
+
+These Windows tests compare specific versions on synthetic workloads. They do not rank products across models. Each comparison answers a different question.
+
+| Question | Result | Evidence |
+| --- | --- | --- |
+| Does shorter command output retain the information needed for review? | RTK 1.4.0 preserved exit codes but omitted required changes on both large diffs. Its native npm test retained the failure with 5.7% fewer bytes. | [First screen](terminal.md) and [extended screen](git-and-npm.md) |
+| Does a compact representation preserve data? | Headroom 0.46.0 reduced the two complete JSON representations by 58–72% versus minification. A separate decoder reconstructed the data. For known fields, direct selection was smaller. | [Offline transformations](headroom.md) |
+| Can the model use those representations? | In direct Qwen4 replay, 16 of 18 responses failed strict parsing. This limits what the test says about content accuracy. | [Unconstrained replay](qwen-replay.md) |
+| Does requiring JSON resolve the problem? | All six short-control answers were valid JSON. Minified input gave 3/3 exact answers and Headroom gave 2/3. The predefined stop rule prevented further comparisons. | [Constrained control](json-control.md) |
+
+## How to interpret the evidence
+
+- [Offline measurements](../../evidence/tool-comparison.csv) include repeated samples. The missing-marker count covers predefined checks only. Some checks reuse a fixture. RTK passed through the generic Python command. Its native npm test appears in the extended screen.
+- [Model measurements](../../evidence/qwen-comparison.csv) cover saved representations sent directly to the same local model. Time includes the replay worker and grading. It excludes model startup, live transformation and agent routing. The local arm used contextual logscan for the stack trace and minification for JSON.
+- The 39,300-token operating budget excluded the wide JSON pair from generation. The smaller representation fit individually. That establishes a potential capacity advantage, with no paired accuracy result.
+- The original tool captures, software distributions, machine-specific harnesses and raw model responses are outside this comparison dataset. See the [replication guide](../reproduce-on-another-interface.md) for designing an independent test.
+
+We retained the existing defaults. Test workload-specific alternatives with realistic acceptance checks before enabling them.

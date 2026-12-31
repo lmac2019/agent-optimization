@@ -1,0 +1,55 @@
+case,task,reads,blocked,other_errors,markup,clean
+installed-flatcfg,investigate,flatcfg.py,0,0,0,1
+installed-flatcfg,repair,,0,0,0,1
+installed-flatcfg,review,flatcfg.py,0,0,0,1
+reason-flatcfg,investigate,flatcfg.py,2,0,0,0
+reason-flatcfg,repair,,0,1,0,0
+reason-flatcfg,review,flatcfg.py,0,0,0,1
+recover-flatcfg,investigate,flatcfg.py,0,0,0,1
+recover-flatcfg,repair,flatcfg.py,0,0,0,1
+recover-flatcfg,review,flatcfg.py,0,0,0,1
+both-flatcfg,investigate,flatcfg.py,3,0,0,0
+both-flatcfg,repair,,0,0,0,1
+both-flatcfg,review,flatcfg.py,0,0,0,1
+both-logscan,investigate,logscan.py,0,0,0,1
+both-logscan,repair,logscan.py,0,0,0,1
+both-logscan,review,logscan.py,0,0,0,1
+recover-logscan,investigate,logscan.py,1,0,0,0
+recover-logscan,repair,logscan.py,0,0,0,1
+recover-logscan,review,logscan.py,0,0,0,1
+reason-logscan,investigate,logscan.py,0,0,0,1
+reason-logscan,repair,,0,0,0,1
+reason-logscan,review,logscan.py,0,0,0,1
+installed-logscan,investigate,logscan.py,0,0,0,1
+installed-logscan,repair,,0,0,0,1
+installed-logscan,review,logscan.py,0,0,0,1
+installed-integrated,scope,,4,0,1,0
+installed-integrated,catalog,flatcfg.py,0,0,0,1
+installed-integrated,events,logscan.py,0,0,0,1
+installed-integrated,audit,flatcfg.py logscan.py,0,0,0,1
+installed-integrated,gate,,0,0,0,1
+both-integrated,scope,flatcfg.py logscan.py,2,0,0,0
+both-integrated,catalog,,0,0,0,1
+both-integrated,events,,0,0,0,1
+both-integrated,audit,flatcfg.py logscan.py,0,0,0,1
+both-integrated,gate,,0,0,0,1
+reason-integrated,scope,flatcfg.py logscan.py,1,0,0,0
+reason-integrated,catalog,,0,0,0,1
+reason-integrated,events,,0,0,0,1
+reason-integrated,audit,flatcfg.py logscan.py,0,0,0,1
+reason-integrated,gate,,0,0,0,1
+reason-integrated-b,scope,flatcfg.py logscan.py,5,0,0,0
+reason-integrated-b,catalog,,0,0,0,1
+reason-integrated-b,events,,0,0,0,1
+reason-integrated-b,audit,flatcfg.py logscan.py,0,0,0,1
+reason-integrated-b,gate,,0,0,0,1
+both-integrated-b,scope,flatcfg.py logscan.py,1,0,0,0
+both-integrated-b,catalog,,0,0,0,1
+both-integrated-b,events,,0,0,0,1
+both-integrated-b,audit,flatcfg.py logscan.py,0,0,0,1
+both-integrated-b,gate,,0,0,0,1
+installed-integrated-b,scope,flatcfg.py logscan.py,0,0,0,1
+installed-integrated-b,catalog,,0,0,0,1
+installed-integrated-b,events,,0,0,0,1
+installed-integrated-b,audit,flatcfg.py logscan.py,0,0,0,1
+installed-integrated-b,gate,,0,0,0,1

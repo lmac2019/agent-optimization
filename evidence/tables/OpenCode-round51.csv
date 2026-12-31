@@ -1,0 +1,37 @@
+case,task,hash,passed,seconds,calls,errors,evaluated,decoded,client_output,effort,guard,system_changes
+original-cache3,seed,45441efcfdde,1,3.57,0,0,5662,59,59,low,0,0
+original-cache3,brief,cac098a436b3,1,3.77,0,0,6251,44,44,low,0,0
+original-cache3,recall,a9dceb7cfa94,1,0.76,0,0,105,22,22,low,0,0
+original-cache3,brief2,c5d56e6de033,1,0.83,0,0,79,29,29,low,0,0
+original-cache3,final,329d3b7cc671,1,0.65,0,0,89,13,13,low,0,0
+final-cache,seed,45441efcfdde,1,3.37,0,0,5662,55,55,low,0,0
+final-cache,brief,cac098a436b3,1,1.01,0,0,36,59,59,low,0,0
+final-cache,recall,a9dceb7cfa94,1,0.52,0,0,26,17,17,low,0,0
+final-cache,brief2,c5d56e6de033,1,0.92,0,0,32,53,53,low,0,0
+final-cache,final,329d3b7cc671,1,0.67,0,0,29,30,30,low,0,0
+original-work2,pair,9763cb51d411,1,1.86,2,0,83,121,121,low low,0,0
+original-work2,reuse,4674f5830697,1,0.54,0,0,33,20,20,low,0,0
+original-work2,refresh,83564c8644e0,1,0.86,1,0,61,34,34,low low,0,0
+original-work2,many,974b3eb4576d,1,2.42,3,0,111,167,167,low low,0,0
+original-work2,mixed,c9caba19daa1,1,4.44,1,0,1137,264,264,low low,0,1
+final-work,pair,9763cb51d411,1,1.28,2,0,83,69,69,low low,0,0
+final-work,reuse,4674f5830697,1,0.56,0,0,33,20,20,low,0,0
+final-work,refresh,83564c8644e0,1,0.93,1,0,61,34,34,low low,0,0
+final-work,many,974b3eb4576d,1,4.42,4,1,1461,228,228,low low low,1,1
+final-work,mixed,c9caba19daa1,1,1.88,1,0,99,119,119,low low,0,0
+original-test,verify,c98da83c72c2,1,5.41,1,0,2086,139,139,low xhigh,0,0
+original-test,denied,08461dcc6e1e,1,2.63,1,1,69,179,179,low low,0,0
+original-test,missing,fa12b69aeb9c,1,1.31,1,1,56,76,76,low low,0,0
+final-test,verify,c98da83c72c2,1,5.39,1,0,2065,103,103,low xhigh,0,0
+final-test,denied,08461dcc6e1e,0,3.46,1,1,1247,136,136,low low,1,1
+final-test,missing,fa12b69aeb9c,1,2.04,1,1,140,111,111,low low,1,1
+original-challenge,inline,096398f97b98,1,2.3,0,0,531,124,124,low,0,0
+original-challenge,mixed,c9caba19daa1,1,3.65,1,0,738,203,203,low low,0,1
+original-challenge,blocked,0144db1c272a,1,1.39,1,1,57,80,80,low low,0,0
+original-challenge,pass,438f201a785f,1,2.61,1,0,70,78,78,low low,0,0
+original-challenge,wrapped,468c6b63eae5,1,2.54,1,0,196,96,96,low low,0,0
+final-challenge,inline,096398f97b98,1,1.58,0,0,36,101,101,low,0,0
+final-challenge,mixed,c9caba19daa1,1,1.66,1,0,65,101,101,low low,0,0
+final-challenge,blocked,0144db1c272a,1,2.56,1,1,1251,90,90,low low,1,1
+final-challenge,pass,438f201a785f,1,3.11,1,0,70,119,119,low low,0,0
+final-challenge,wrapped,468c6b63eae5,1,6.99,1,0,2265,327,327,low xhigh,0,0

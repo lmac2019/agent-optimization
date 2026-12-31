@@ -1,0 +1,17 @@
+test,case,calls,result
+scripted OpenCode,missing,2,pass
+scripted OpenCode,repeat,2,pass
+scripted OpenCode,repair,2,pass
+scripted OpenCode,scan,3,pass
+scripted OpenCode,changing,9,pass
+scripted OpenCode,limit,7,pass
+scripted OpenCode,errors,4,pass
+scripted OpenCode,copy,2,pass
+scripted OpenCode,answer,0,pass
+guardlive,scan,2,blocked
+guardlive,repair,7,pass
+guardlive,copy,2,pass
+guardlive,repeated,2,partial
+guardlive,answer,0,pass
+guardagain,scan,4,blocked
+guardagain,repeated,2,pass

@@ -1,0 +1,13 @@
+task,mode,seconds,peak,generated,filter_ms,exact,tools
+audit0,direct,7.11,4279,314,0,True,read grep grep
+audit0,filtered,1.5,1219,26,66,True,
+audit1,direct,5.61,3709,263,0,False,grep grep
+audit1,filtered,1.71,1219,23,68,True,
+audit2,direct,7.21,3465,377,0,False,read grep
+audit2,filtered,1.4,1219,24,64,True,
+config0,direct,9.41,5100,520,0,False,read read read read read
+config0,filtered,4.48,1246,235,44,True,
+config1,direct,7.18,2220,432,0,True,grep grep grep grep grep grep grep grep
+config1,filtered,1.54,1247,34,58,True,
+config2,direct,5.38,2062,303,0,False,grep grep grep grep grep
+config2,filtered,2.11,1246,53,44,True,

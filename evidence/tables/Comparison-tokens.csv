@@ -1,0 +1,13 @@
+case,requests,prompt_eval,decoded,summary_requests,incomplete
+plain-1,41,2110,5044,0,2
+live-1,11,3949,791,0,0
+live-2,13,3827,678,0,0
+plain-2,43,2266,5386,0,2
+plain-long1,12,102800,1657,2,0
+live-long1,11,121444,780,1,0
+live-long2,11,121493,837,1,0
+plain-long2,12,102834,1595,2,0
+live-fresh1,7,1626,563,0,0
+plain-fresh1,7,266,1196,0,0
+plain-fresh2,7,266,1020,0,0
+live-fresh2,7,1626,480,0,0

@@ -1,0 +1,15 @@
+case,seconds,reason,generated,evaluated,calls,tool_errors,edits,hints,recovered,accepted,final,gate,peak
+installed-flatcfg,33.62,850,1763,10404,6,0,1,0,1,1,1,1,6463
+reason-flatcfg,30.02,371,1297,13297,9,3,1,0,1,1,1,1,6400
+recover-flatcfg,26.98,227,1166,10893,7,0,1,1,1,1,1,1,6244
+both-flatcfg,25.74,28,964,13379,9,3,1,1,1,1,1,1,6260
+both-logscan,32.24,642,1345,16736,7,0,1,1,1,1,1,1,7901
+recover-logscan,41.52,1172,2303,14435,8,1,1,1,1,1,1,1,8706
+reason-logscan,22.74,113,686,13660,6,0,1,0,1,1,1,1,5826
+installed-logscan,32.03,899,1556,12811,6,0,1,0,1,1,1,1,7928
+installed-integrated,44.28,202,1659,22779,16,4,2,0,2,2,2,1,8776
+both-integrated,66.9,1541,3486,24732,14,2,2,2,2,2,2,1,10326
+reason-integrated,87.23,3428,5211,26436,13,1,2,0,2,2,2,1,12080
+reason-integrated-b,74.91,1877,3808,25049,17,5,2,0,2,2,2,1,10854
+both-integrated-b,104.26,3481,5059,27380,13,1,2,2,2,2,2,1,11873
+installed-integrated-b,68.59,1721,3566,23995,12,0,2,0,2,2,2,1,10504

@@ -1,0 +1,16 @@
+case,seconds,peak_parent_input,parent_tools,exact_answer
+directS0,3.16,1112,grep,True
+directS1,1.83,1091,grep,True
+directS2,2.79,1133,grep,True
+childS0,4.35,1850,subagent,True
+childS1,3.94,1853,subagent,True
+childS2,4.14,1872,subagent,True
+directWide0,3.53,2334,grep,True
+directWide1,3.2,2350,grep,True
+directWide2,3.18,2336,grep,True
+childWide0,9.91,3780,subagent grep,True
+childWide1,4.92,1974,subagent,True
+childWide2,5.64,2026,subagent,True
+directWideNarrowFix0,2.67,1144,grep,True
+directWideNarrowFix1,2.59,1190,grep,True
+directWideNarrowFix2,2.03,1141,grep,True

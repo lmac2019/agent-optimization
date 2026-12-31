@@ -1,0 +1,11 @@
+profile,suite,passed,turns,seconds,tool_calls,output_tokens,server_prompt_eval,server_decode,peak_input,slowest_s
+live,routine,27,28,61.97,19,2892,11015,2892,2174,12.95
+local,routine,27,28,49.19,10,2133,9998,2133,1487,4.37
+live,project,1,4,41.04,15,2125,8783,2125,6720,23.3
+live,projectscope,4,5,46.09,5,2560,8909,2560,6925,28.53
+local,projectscope,3,5,49.26,5,2757,8832,2757,7182,36.69
+live,long,10,10,68.57,0,296,121467,763,38684,34.73
+live,longlate,2,10,80.85,0,592,130980,1149,47538,41.58
+live,longdyn,10,10,67.22,0,255,121409,617,38529,32.18
+live,longverifydyn,9,9,61.87,3,514,94934,982,38634,34.62
+live,longverify,9,9,57.4,3,324,94759,918,38480,34.69
