@@ -11,6 +11,8 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 
 ## Local inference engines
 
+[Windows CUDA comparison](windows-engines.md) on two original Qwen4 builds. Seppia passed both and was faster on two long lookups. Early stalls made both short suites slower overall. [Request data](../../evidence/windows-engines.csv)
+
 [Strata and llama.cpp](strata.md) tested with two split Qwen4 builds. Both hit different Strata compatibility limits.
 
 ## OpenCode tools and desktop tests
