@@ -1,0 +1,12 @@
+tool,version,workload,mode,attempts,completed,exact_or_gate_passes,before_tool_bytes,returned_tool_bytes,notes
+DCP,3.2.2,native scripted compression,mock,2,2,,690,65,Sampled tool payload before vs follow-up tool payload; summary bytes excluded
+DCP,3.2.2,native scripted compression raw bypass,mock,2,2,,21016,65,Tool payload bytes only; summary bytes excluded
+OpenCode native,2.6.7,repeat shell stress,mock,2,0,,,,Both turns timed out
+DCP,3.2.2,repeat shell stress,mock,2,0,,,,Both turns timed out
+Context Mode,2.2.25,initial diagnostic retrieval,mock,1,1,1,,2580,Index acknowledgment excluded
+Context Mode,2.2.25,denied canary,mock,2,2,2,,,Blocked both requested reads; canary never returned
+Context Mode,2.2.25,narrow retrieval before edit,mock,1,1,1,,829,Exact current diagnostic found
+Context Mode,2.2.25,narrow retrieval after re-index,mock,1,1,0,,1641,Both stale and current diagnostics returned
+logscan,installed,narrow retrieval after edit,local CLI,3,3,3,,138,Median CLI time 65.129 ms
+Claude-Mem,18.4.0,package staging,registry,1,0,,,,Transfer 260468755 B; cap 262144000 B; root tarball 17058912 B
+Curated SQLite,installed,recall and source freshness,local lookup,6,6,6,,,Database 32768 B; no observer inference

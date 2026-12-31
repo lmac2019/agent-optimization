@@ -1,0 +1,16 @@
+tool,version,workload,mode,attempts,completed,passed,returned_bytes,elapsed_ms,notes
+Context Mode,2.2.25,purge source,OpenCode mock,1,1,1,65,31.934,Removed six rows; elapsed between mock requests with host overhead
+Context Mode,2.2.25,verify empty purged source,OpenCode mock,1,1,1,188,,Zero hits across zero sources
+Context Mode,2.2.25,re-index changed source,OpenCode mock,1,1,1,87,,Index acknowledgment
+Context Mode,2.2.25,search changed source,OpenCode mock,1,1,1,829,,Only revised diagnostic returned
+Context Mode,2.2.25,deny canary file,OpenCode mock,1,1,1,89,,Expected deny; no canary in model requests
+Context Mode,2.2.25,purge re-index search,OpenCode mock,1,1,1,981,,Extra empty-source verification adds 188 B
+logscan,installed,search changed source,local CLI,3,3,3,138,65.129,Prior screen; median per-command time
+Claude-Mem,18.4.0,manual save,owned loopback API,3,3,3,362,,All saves returned HTTP 200 and persisted
+Claude-Mem,18.4.0,same-profile restart,isolated Bun worker,1,0,0,,,Windows status 0xC0000008
+Claude-Mem,18.4.0,persisted recall,SQLite-backup recovery and API,1,1,1,1270,81.072,Current value persisted with old revision present
+Claude-Mem,18.4.0,current only,structured keyword API,1,1,0,1270,15.75,Both revisions returned
+Claude-Mem,18.4.0,superseded value suppressed,structured keyword API,1,1,0,687,17.628,Superseded revision returned
+Claude-Mem,18.4.0,unknown key,structured keyword API,1,1,1,123,2.228,Zero observations returned
+Claude-Mem,18.4.0,project isolation,structured keyword API,1,1,1,693,2.38,Only selected project's observation returned
+Curated SQLite,installed,recall and source freshness,local lookup,6,6,6,,,Prior screen; 32768 B database

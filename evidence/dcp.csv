@@ -1,0 +1,9 @@
+arm,turn,request,request_bytes,tool_schemas_compact_bytes,summary_messages_compact_bytes,exact_fact_and_prior_error,filler_present,provider_content_tags,cli_trace_tags,assistant_answer_tags
+baseline,1,1,3188,936,0,False,False,0,0,0
+baseline,1,2,31623,936,0,True,True,0,0,0
+baseline,2,1,31784,936,0,True,True,0,0,0
+baseline,2,2,32069,936,0,True,True,0,0,0
+dcp,1,1,9841,5422,0,False,False,5,0,0
+dcp,1,2,38281,5422,0,True,True,6,0,0
+dcp,2,1,38456,5422,0,True,True,8,4,0
+dcp,2,2,10612,5422,148,True,False,8,4,0

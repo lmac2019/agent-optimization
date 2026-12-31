@@ -9,6 +9,13 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 | Can the model use those representations? | In direct Qwen4 replay, 16 of 18 responses failed strict parsing. This limits what the test says about content accuracy. | [Unconstrained replay](qwen-replay.md) |
 | Does requiring JSON resolve the problem? | All six short-control answers were valid JSON. Minified input gave 3/3 exact answers and Headroom gave 2/3. The predefined stop rule prevented further comparisons. | [Constrained control](json-control.md) |
 
+## OpenCode tools and desktop tests
+
+- [Initial screen](plugin-screen.md) with [measurements](../../evidence/plugin-screen.csv). Follow-ups below replace the initial blockers.
+- [DCP](dcp.md) cut the final request by 66.9% and the four requests together by 1.5% in a scripted exchange. [Request sizes](../../evidence/dcp.csv)
+- [Context Mode and Claude-Mem](memory-context.md) both showed stale results in specific tests. Explicit purge and reindex worked for Context Mode. Claude-Mem restart failed on this Windows setup. [Checks](../../evidence/memory-context.csv)
+- [Desktop model comparison](desktop.md) used live local inference. The plugin checks used controlled inputs and cannot establish live model token savings.
+
 ## How to interpret the evidence
 
 - [Offline measurements](../../evidence/tool-comparison.csv) include repeated samples. The missing-marker count covers predefined checks only. Some checks reuse a fixture. RTK passed through the generic Python command. Its native npm test appears in the extended screen.
