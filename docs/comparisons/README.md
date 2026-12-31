@@ -9,6 +9,10 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 | Can the model use those representations? | In direct Qwen4 replay, 16 of 18 responses failed strict parsing. This limits what the test says about content accuracy. | [Unconstrained replay](qwen-replay.md) |
 | Does requiring JSON resolve the problem? | All six short-control answers were valid JSON. Minified input gave 3/3 exact answers and Headroom gave 2/3. The predefined stop rule prevented further comparisons. | [Constrained control](json-control.md) |
 
+## Local inference engines
+
+[Strata and llama.cpp](strata.md) tested with two split Qwen4 builds. Both hit different Strata compatibility limits.
+
 ## OpenCode tools and desktop tests
 
 - [Initial screen](plugin-screen.md) with [measurements](../../evidence/plugin-screen.csv). Follow-ups below replace the initial blockers.
