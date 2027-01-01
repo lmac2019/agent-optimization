@@ -17,6 +17,20 @@
 
 Session time includes launch, requests, tool exchange, worker overhead and cleanup. Readiness means the server listed the expected model. Adding the first request's time to first visible token excludes client setup between the two measurements. Memory figures are system-wide minima at potentially different times. Commit is memory the operating system can still promise to applications.
 
+## Did the engines compete for resources?
+
+No. The controller ran a single blocking queue on one loopback port. It verified process exit and port release before continuing. All 12 servers exited with code 0. Each engine went first in three of the six pairs. The [session rows](../../evidence/engine-sessions-v2.csv) are in launch order and include starting resources.
+
+| Free memory before launch, GiB | llama.cpp mean | Seppia mean | Largest gap within a pair |
+| --- | ---: | ---: | ---: |
+| GPU | 21.70 | 21.76 | 0.220 |
+| Physical RAM | 24.61 | 24.63 | 0.162 |
+| Commit | 38.87 | 38.91 | 0.189 |
+
+The starting memory levels were similar. The engines chose different memory placement, which helps explain why their remaining headroom differed under load. The screen did not control OS file residency, background load, clock speeds or temperature. With alternating pair order, some starts immediately followed the same engine. Two llama.cpp starts took about 7 seconds to become ready, while the others took 47–49 seconds. The data cannot attribute that variation to a specific cause.
+
+Treat total session time as descriptive. Subtracting server readiness leaves 227.41 seconds on llama.cpp and 135.24 on Seppia across the six sessions, including first-request delays and cleanup. Seppia won all six new 32K lookups, while llama.cpp was faster on five of six immediate 32K repeats. Only one 16K pair met the exact format on both engines, which limits comparison of time to a usable 16K answer.
+
 ## Median request duration in seconds
 
 Each cell covers six responses, including formatting misses. New means the first submission of a prompt in that process. Repeat means an immediate byte-identical resubmission. Both servers reported extensive input cache reuse on repeats.
