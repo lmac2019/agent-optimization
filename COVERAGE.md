@@ -66,4 +66,6 @@ This register covers every ID from 00 through 55. A documented round has an expl
 
 The [optimization history](docs/optimization-history.md) retains the experiment sequence and limitations. The measured series include small local workers, multi-file delegation, single-model filtering, routing between filters, exact output, retry protection, reasoning variants, adaptive effort, persistent compaction, read guidance, launcher pressure, terminal sampling, selective recall and vision. Filenames such as `vision50` are useful leads but are insufficient to establish round attribution.
 
+[Installed OpenCode workflow comparison](docs/comparisons/installed-open-code-workflows.md) preserves the aggregate outcomes, timing and scope of six matched v6 Low maintenance tasks per engine.
+
 Research and proposals are marked as such in the tracker. A preserved aggregate table does not imply that a full replay, raw record or independently verified outcome is available for that round.
