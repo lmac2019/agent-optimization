@@ -11,6 +11,8 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 
 ## Local inference engines
 
+[Six paired starts on Standard v2](engine-replication.md) measured new and repeated prompts through 32K. Both engines passed 40/48 exact responses. Seppia was faster on new long inputs. Total session time favored llama.cpp.
+
 [Windows CUDA comparison](windows-engines.md) on two original Qwen4 builds. Seppia passed both and was faster on two long lookups. Early stalls made both short suites slower overall. [Request data](../../evidence/windows-engines.csv)
 
 [Strata and llama.cpp](strata.md) tested with two split Qwen4 builds. Both hit different Strata compatibility limits.
