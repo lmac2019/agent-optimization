@@ -8,6 +8,7 @@ Command-line tools and a benchmark method for reducing the amount of log, test a
 | --- | --- | --- |
 | [Repeated log lines](docs/results-53-55.md) | Fresh prompt tokens fell from 13,472 to 504 on a highly repetitive fixture. Both configurations passed 6/6 checks. | Across all log tests, the reduction was 13.1%. Measure your own mix. |
 | [Project discovery](docs/round-56.md) | Guidance alone took 89.49 seconds versus 107.56 seconds for the installed setup. All three configurations passed 6/6. | Most savings came from requests with ambiguous filenames. |
+| [Discovery replication](docs/discovery-replication.md) | Installed instructions passed 32/36 versus 30/36 with guidance. Guidance took 4.7% longer even excluding the two timeout pairs. | Keep the installed instructions. The earlier time saving did not repeat. |
 | [Local engine replication](docs/comparisons/engine-replication.md) | Median new 32K lookup took 3.27 s on Seppia and 15.65 s on llama.cpp. Both passed 40/48 exact outputs. | Including startup, the six sessions took 455.6 s on Seppia and 434.1 s on llama.cpp. |
 | [RTK and Headroom](docs/comparisons/README.md) | RTK omitted required lines on large diffs. Headroom reduced nested JSON input tokens by 49.8% in a direct replay with poor answer reliability. | Check critical evidence and correct answers alongside size and speed. |
 | [OpenCode comparisons](docs/comparisons/README.md) | [Desktop models](docs/comparisons/desktop.md), DCP, Context Mode and Claude-Mem | Check complete exchanges and strict formatting. |
