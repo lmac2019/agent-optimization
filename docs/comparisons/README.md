@@ -11,6 +11,8 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 
 ## Local inference engines
 
+[Local router reliability](router-reliability.md) records a confirmed resource guard stop and offline checks for a bounded unexpected-exit recovery and passive monitoring.
+
 [Installed OpenCode workflows](installed-open-code-workflows.md) exercised native tools and real failing checks on six v6 Low maintenance tasks per engine. Both engines demonstrated terminal filtering. Fixed order and warm state limit the paired time comparison.
 
 [Six paired starts on Standard v2](engine-replication.md) measured new and repeated prompts through 32K. Both engines passed 40/48 exact responses. Seppia was faster on new long inputs. Total session time favored llama.cpp.
