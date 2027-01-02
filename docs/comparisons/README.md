@@ -11,6 +11,8 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 
 ## Local inference engines
 
+[Process RAM monitoring](process-ram-monitoring.md) explains private commit, resident private RAM and bounded snapshots around router events.
+
 [Local GPU headroom](gpu-headroom.md) records one unloaded-to-loaded model observation and how the passive monitor reports VRAM, RAM and commit pressure.
 
 [Local router reliability](router-reliability.md) records a confirmed resource guard stop and offline checks for a bounded unexpected-exit recovery and passive monitoring.

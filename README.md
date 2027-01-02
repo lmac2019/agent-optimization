@@ -13,6 +13,7 @@ Command-line tools and a benchmark method for reducing the amount of log, test a
 | [Installed OpenCode engine workflows](docs/comparisons/installed-open-code-workflows.md) | Seppia passed 5/6 and llama.cpp 6/6 under the fixture grader. | Seppia’s median was 19.739 s lower across five functionally matched pairs. No pair met the full clean gate on both. |
 | [Local router reliability](docs/comparisons/router-reliability.md) | An intentional resource guard stop was confirmed. A separate unexpected-exit recovery passed offline tests. | Resource stops still require manual recovery. Live restart remains unverified. |
 | [Local GPU headroom](docs/comparisons/gpu-headroom.md) | One short loaded v6 Low request left about 2.1 GiB free on a 24 GiB GPU. | Monitor loaded headroom separately from the launch floor. Concurrent workloads were untested. |
+| [Process RAM monitoring](docs/comparisons/process-ram-monitoring.md) | Independent offline checks distinguish private commit from resident private RAM. | Use bounded evidence near a guard rather than attributing pressure from one snapshot. |
 | [RTK and Headroom](docs/comparisons/README.md) | RTK omitted required lines on large diffs. Headroom reduced nested JSON input tokens by 49.8% in a direct replay with poor answer reliability. | Check critical evidence and correct answers alongside size and speed. |
 | [OpenCode comparisons](docs/comparisons/README.md) | [Desktop models](docs/comparisons/desktop.md), DCP, Context Mode and Claude-Mem | Check complete exchanges and strict formatting. |
 
