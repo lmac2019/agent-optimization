@@ -9,6 +9,8 @@ These Windows tests compare specific versions on synthetic workloads. They do no
 | Can the model use those representations? | In direct Qwen4 replay, 16 of 18 responses failed strict parsing. This limits what the test says about content accuracy. | [Unconstrained replay](qwen-replay.md) |
 | Does requiring JSON resolve the problem? | All six short-control answers were valid JSON. Minified input gave 3/3 exact answers and Headroom gave 2/3. The predefined stop rule prevented further comparisons. | [Constrained control](json-control.md) |
 
+[OpenCode terminal filtering replay](terminal-filtering-replay.md) measured request bytes and evidence retention across eight paired synthetic cases.
+
 ## Local inference engines
 
 [Process RAM monitoring](process-ram-monitoring.md) explains private commit, resident private RAM and bounded snapshots around router events.
